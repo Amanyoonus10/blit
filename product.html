@@ -963,6 +963,227 @@
         padding: 9px 6px;
       }
     }
+
+    /* Mobile Optimization for All Embedded Range Catalog Sections */
+    @media (max-width: 768px) {
+      .w-hero-fullscreen > div,
+      .v-hero-fullscreen > div,
+      .cw-hero-fullscreen > div,
+      .en-hero-fullscreen > div,
+      .metal-clad-hero-fullscreen > div,
+      .ip66-hero-fullscreen > div,
+      .ip66-socket-hero-fullscreen > div,
+      .ip55-hero-fullscreen > div {
+        padding: 32px 18px !important;
+        gap: 24px !important;
+      }
+
+      .w-hero-fullscreen > div > div,
+      .v-hero-fullscreen > div > div,
+      .cw-hero-fullscreen > div > div,
+      .en-hero-fullscreen > div > div,
+      .metal-clad-hero-fullscreen > div > div,
+      .ip66-hero-fullscreen > div > div,
+      .ip66-socket-hero-fullscreen > div > div,
+      .ip55-hero-fullscreen > div > div {
+        min-width: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      .w-hero-fullscreen h1,
+      .v-hero-fullscreen h1,
+      .cw-hero-fullscreen h1,
+      .en-hero-fullscreen h1,
+      .metal-clad-hero-fullscreen h1,
+      .ip66-hero-fullscreen h1,
+      .ip66-socket-hero-fullscreen h1,
+      .ip55-hero-fullscreen h1 {
+        font-size: 28px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 10px !important;
+      }
+
+      .w-hero-fullscreen p,
+      .v-hero-fullscreen p,
+      .cw-hero-fullscreen p,
+      .en-hero-fullscreen p,
+      .metal-clad-hero-fullscreen p,
+      .ip66-hero-fullscreen p,
+      .ip66-socket-hero-fullscreen p,
+      .ip55-hero-fullscreen p {
+        font-size: 14px !important;
+        margin-bottom: 8px !important;
+      }
+
+      .w-hero-fullscreen img,
+      .v-hero-fullscreen img,
+      .cw-hero-fullscreen img,
+      .en-hero-fullscreen img,
+      .metal-clad-hero-fullscreen img,
+      .ip66-hero-fullscreen img,
+      .ip66-socket-hero-fullscreen img,
+      .ip55-hero-fullscreen img {
+        height: 140px !important;
+        max-width: 44% !important;
+      }
+
+      .w-catalog-outer-box,
+      .v-catalog-outer-box,
+      .cw-catalog-outer-box,
+      .en-catalog-outer-box,
+      .metal-clad-catalog-outer-box,
+      .ip66-catalog-outer-box,
+      .ip66-socket-catalog-outer-box,
+      .ip55-catalog-outer-box {
+        padding: 18px 14px !important;
+        border-radius: 16px !important;
+      }
+
+      .w-hero-container,
+      .v-hero-container,
+      .cw-hero-container,
+      .en-hero-container,
+      .metal-clad-hero-container,
+      .ip66-hero-container,
+      .ip66-socket-hero-container,
+      .ip55-hero-container {
+        margin-bottom: 28px !important;
+        border-radius: 14px !important;
+      }
+
+      .w-hero-content,
+      .v-hero-content,
+      .cw-hero-content,
+      .en-hero-content,
+      .metal-clad-hero-content,
+      .ip66-hero-content,
+      .ip66-socket-hero-content,
+      .ip55-hero-content {
+        padding: 14px !important;
+      }
+
+      .w-features-row,
+      .v-features-row,
+      .cw-features-row,
+      .en-features-row,
+      .metal-clad-features-row,
+      .ip66-features-row,
+      .ip66-socket-features-row,
+      .ip55-features-row {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+      }
+
+      .w-features-row > div:last-child,
+      .v-features-row > div:last-child,
+      .cw-features-row > div:last-child,
+      .en-features-row > div:last-child,
+      .metal-clad-features-row > div:last-child,
+      .ip66-features-row > div:last-child,
+      .ip66-socket-features-row > div:last-child,
+      .ip55-features-row > div:last-child {
+        grid-column: 1 / -1;
+      }
+
+      #w-products-grid,
+      #v-products-grid,
+      #cw-products-grid,
+      #en-products-grid,
+      #metal-clad-products-grid,
+      #ip66-products-grid,
+      #ip66-socket-products-grid,
+      #ip55-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+        margin-bottom: 36px !important;
+      }
+
+      .w-product-card-item,
+      .v-product-card-item,
+      .cw-product-card-item,
+      .en-product-card-item,
+      .metal-clad-product-card-item,
+      .ip66-product-card-item,
+      .ip66-socket-product-card-item,
+      .ip55-product-card-item {
+        padding: 12px !important;
+        border-radius: 12px !important;
+      }
+
+      .w-product-card-item > div:first-child,
+      .v-product-card-item > div:first-child,
+      .cw-product-card-item > div:first-child,
+      .en-product-card-item > div:first-child,
+      .metal-clad-product-card-item > div:first-child,
+      .ip66-product-card-item > div:first-child,
+      .ip66-socket-product-card-item > div:first-child,
+      .ip55-product-card-item > div:first-child {
+        height: 135px !important;
+        margin-bottom: 10px !important;
+      }
+
+      .w-product-card-item h4,
+      .v-product-card-item h4,
+      .cw-product-card-item h4,
+      .en-product-card-item h4,
+      .metal-clad-product-card-item h4,
+      .ip66-product-card-item h4,
+      .ip66-socket-product-card-item h4,
+      .ip55-product-card-item h4 {
+        font-size: 13.5px !important;
+      }
+
+      .w-product-card-item p,
+      .v-product-card-item p,
+      .cw-product-card-item p,
+      .en-product-card-item p,
+      .metal-clad-product-card-item p,
+      .ip66-product-card-item p,
+      .ip66-socket-product-card-item p,
+      .ip55-product-card-item p {
+        font-size: 11.5px !important;
+      }
+
+      #w-download-catalogue-card,
+      #v-download-catalogue-card,
+      #cw-download-catalogue-card,
+      #en-download-catalogue-card,
+      #metal-clad-download-catalogue-card,
+      #ip66-download-catalogue-card,
+      #ip66-socket-download-catalogue-card,
+      #ip55-download-catalogue-card {
+        flex-direction: column !important;
+        padding: 22px 18px !important;
+        gap: 14px !important;
+      }
+
+      #w-catalogue-download-link,
+      #v-catalogue-download-link,
+      #cw-catalogue-download-link,
+      #en-catalogue-download-link,
+      #metal-clad-catalogue-download-link,
+      #ip66-catalogue-download-link,
+      #ip66-socket-catalogue-download-link,
+      #ip55-catalogue-download-link {
+        width: 100% !important;
+        justify-content: center !important;
+        text-align: center !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      #w-products-grid,
+      #v-products-grid,
+      #cw-products-grid,
+      #en-products-grid,
+      #metal-clad-products-grid,
+      #ip66-products-grid,
+      #ip66-socket-products-grid,
+      #ip55-products-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
   </style>
 </head>
 <body>

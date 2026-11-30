@@ -8,6 +8,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 85px;
+  overflow-x: hidden;
 }
 
 :root {
@@ -2832,6 +2833,24 @@ button {
   }
   .distributor-details-col > div > div {
     grid-column: span 1 !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-footer {
+    padding: 48px 0 32px !important;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+    margin-bottom: 24px !important;
+  }
+  .footer-links a {
+    padding: 4px 0;
+    display: inline-block;
+  }
+  .footer-desc {
+    margin-bottom: 12px !important;
   }
 }
 
