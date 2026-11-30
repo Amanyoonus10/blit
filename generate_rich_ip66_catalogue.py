@@ -53,11 +53,11 @@ pdf.set_auto_page_break(auto=True, margin=18)
 
 IP66_CATEGORIES = [
     {
-        "cat_title": "1. IP66 Weatherproof Switches (20AX High Inrush Capacity)",
+        "cat_title": "1. IP66 Weatherproof Switches (10A / 20A DP)",
         "items": [
-            {"code": "BTAG3012WHI", "desc": "1 Gang 2 Way Weatherproof Switch (20AX)", "dim": "86 x 86 mm", "std": "BS EN 60669-1 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG3012WHI.webp"},
-            {"code": "BTAG3022WHI", "desc": "2 Gang 2 Way Weatherproof Switch (20AX)", "dim": "86 x 86 mm", "std": "BS EN 60669-1 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG3022WHI.webp"},
-            {"code": "BTAG3013WHI", "desc": "1 Gang Intermediate Weatherproof Switch (20AX)", "dim": "86 x 86 mm", "std": "BS EN 60669-1 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG3013WHI.webp"},
+            {"code": "BTAG3012WHI", "desc": "1 Gang 2 Way Weatherproof Switch (10A)", "dim": "86 x 86 mm", "std": "BS EN 60669-1 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG3012WHI.webp"},
+            {"code": "BTAG3022WHI", "desc": "2 Gang 2 Way Weatherproof Switch (10A)", "dim": "86 x 86 mm", "std": "BS EN 60669-1 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG3022WHI.webp"},
+            {"code": "BTAG3013WHI", "desc": "1 Gang Intermediate Weatherproof Switch (10A)", "dim": "86 x 86 mm", "std": "BS EN 60669-1 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG3013WHI.webp"},
             {"code": "BTAG3016WHI-BEL", "desc": "1 Gang Retractive Bell Push Switch (10A)", "dim": "86 x 86 mm", "std": "BS EN 60669-1 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG3016WHI-BEL.webp"},
             {"code": "BTAG3214WHI", "desc": "20A Double Pole Isolator Switch + Neon", "dim": "86 x 86 mm", "std": "BS EN 60669-2-1 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG3214WHI.webp"}
         ]
@@ -76,7 +76,7 @@ pdf.cell(170, 8, 'IP66 WEATHERPROOF WIRING ACCESSORIES')
 pdf.set_font('Helvetica', '', 9.5)
 pdf.set_text_color(71, 85, 105)
 pdf.set_xy(20, 36)
-pdf.cell(170, 6, 'Dust-Tight & High Pressure Water Jet Protected Outdoor Switches & Protective Enclosures')
+pdf.cell(170, 6, 'Weatherproof Switches and Enclosures for Outdoor and Demanding Commercial Environments')
 pdf.set_y(54)
 
 for cat in IP66_CATEGORIES:

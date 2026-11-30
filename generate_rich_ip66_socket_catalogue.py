@@ -82,7 +82,7 @@ pdf.cell(170, 8, 'IP66 SOCKET & ENCLOSURE RANGE', 0, 1, 'L')
 pdf.set_font('Helvetica', '', 9.5)
 pdf.set_text_color(71, 85, 105)
 pdf.set_x(20)
-pdf.cell(170, 6, 'Waterproof Power Outlets, Padlockable Enclosures & Heavy-Duty Outdoor Wiring Boxes', 0, 1, 'L')
+pdf.cell(170, 6, 'Weatherproof Switched Sockets and Protective Enclosures for Outdoor Power Connections', 0, 1, 'L')
 pdf.ln(8)
 
 for cat in IP66_SOCKET_CATEGORIES:

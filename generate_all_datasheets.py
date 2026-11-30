@@ -82,7 +82,7 @@ ALL_DATASHEETS = [
     # 1. Ventilation
     {
         "category": "Air & Ventilation",
-        "name": "BLIT Industrial Stand Fan – 3 Blade",
+        "name": "BLIT Industrial Stand Fan",
         "models": "BT100 – 24\" | BT102 – 26\" | BT101 – 30\"",
         "img": "assets/products/ventilation/industrial_stand_fan.webp",
         "desc": "Heavy-duty industrial stand fan engineered for powerful air circulation, dependable performance, and robust commercial ventilation.",
@@ -106,7 +106,7 @@ ALL_DATASHEETS = [
     },
     {
         "category": "Air & Ventilation",
-        "name": "BLIT Industrial Wall Fan – 3 Blade",
+        "name": "BLIT Industrial Wall Fan",
         "models": "BT110 – 24\" | BT108 – 26\" | BT109 – 30\"",
         "img": "assets/products/ventilation/industrial_wall_fan.webp",
         "desc": "Heavy-duty wall-mounted industrial fan designed for efficient air distribution, space-saving installation, and continuous industrial operation.",
@@ -130,7 +130,7 @@ ALL_DATASHEETS = [
     },
     {
         "category": "Air & Ventilation",
-        "name": "BLIT Heavy-Duty Industrial Stand Fan – 2 Blade",
+        "name": "BLIT Heavy-Duty Stand Fan",
         "models": "BT271 – 24\" | BT273 – 30\"",
         "img": "assets/products/ventilation/industrial_stand_fan_2blade.webp",
         "desc": "High-performance industrial stand fan featuring a heavy-duty two-blade design for powerful airflow and dependable operation.",
@@ -154,7 +154,7 @@ ALL_DATASHEETS = [
     },
     {
         "category": "Air & Ventilation",
-        "name": "BLIT Heavy-Duty Industrial Wall Fan – 2 Blade",
+        "name": "BLIT Heavy-Duty Wall Fan",
         "models": "BT275 – 24\" | BT277 – 30\"",
         "img": "assets/products/ventilation/industrial_wall_fan_2blade.webp",
         "desc": "Heavy-duty wall-mounted industrial fan combining powerful two-blade airflow with durable construction and space-efficient installation.",
@@ -178,26 +178,71 @@ ALL_DATASHEETS = [
     },
     {
         "category": "Air & Ventilation",
-        "name": "BLIT Mist Fan Series",
-        "models": "BT155 – 24\" | BT156 – 26\"",
-        "img": "assets/products/ventilation/mist_fan.webp",
-        "desc": "Heavy-duty industrial mist fan combining powerful airflow with fine mist cooling for effective temperature control and enhanced comfort.",
-        "overview": "The BLIT Mist Fan Series is designed to deliver effective cooling comfort through a combination of powerful air circulation and centrifugal water mist dispersion. Equipped with a sealed copper-wound motor and adjustable mist regulator, the fan provides evaporative temperature reduction across large open spaces.",
+        "name": "BLIT Mist Stand Fan",
+        "models": "BT155 – 24\"",
+        "img": "assets/products/ventilation/mist_fan_bt155.webp",
+        "desc": "Heavy-duty mist stand fan combining powerful air circulation with fine mist cooling for enhanced comfort in warm environments.",
+        "overview": "The BLIT Mist Stand Fan is designed to deliver effective cooling comfort through a combination of powerful airflow and fine water mist dispersion. Developed for warm commercial, industrial, and suitable outdoor environments, the range provides a practical solution for improving comfort through air circulation and evaporative cooling. Equipped with a copper-wound motor, the fan combines dependable airflow with adjustable mist output for flexible cooling operation. Its freestanding pedestal configuration allows convenient positioning across different working environments, making it suitable for applications requiring adaptable cooling solutions.",
         "keyFeatures": [
             "Copper-Wound Motor",
             "Fine Mist Cooling Technology",
             "Adjustable Mist Output",
-            "Stand & Wall-Mounted Options"
+            "Freestanding Pedestal Design"
         ],
         "specs_table": [
-            ("Model Designation", "BT155 (24\" / 600mm) | BT156 (26\" / 650mm)"),
+            ("Model Designation", "BT155 (24\" / 600mm)"),
             ("Operating Voltage / Frequency", "220-240V ~ 50/60 Hz (Single Phase AC)"),
             ("Cooling Principle", "Centrifugal Ultra-Fine Water Atomiser (No Clogging Nozzles)"),
             ("Motor Specification", "Sealed Water-Resistant Copper-Wound Motor"),
-            ("Water Reservoir Capacity", "High-Capacity Heavy-Duty Integrated Water Tank (Up to 40L)"),
+            ("Water Reservoir Capacity", "High-Capacity Heavy-Duty Integrated Water Tank"),
             ("Regulation & Control", "Adjustable Mist Output Volume & 3-Speed Airflow Adjustment"),
-            ("Mobility & Base", "Heavy-Duty Pedestal Stand with Smooth Locking Swivel Castors"),
+            ("Configuration", "Freestanding Pedestal Stand with Smooth Swivel Castors"),
             ("Recommended Applications", "Outdoor Patios, Event Venues, Greenhouses, Commercial Terraces, Workshops")
+        ]
+    },
+    {
+        "category": "Air & Ventilation",
+        "name": "BLIT Mist Wall Fan",
+        "models": "BT156 – 26\"",
+        "img": "assets/products/ventilation/mist_fan_bt156.webp",
+        "desc": "Heavy-duty wall-mounted mist fan combining powerful airflow with fine mist cooling and space-saving installation.",
+        "overview": "The BLIT Mist Wall Fan is engineered to provide effective cooling comfort through powerful air circulation and fine water mist dispersion. Designed for commercial, industrial, and suitable outdoor environments, the range offers a practical solution for improving comfort in spaces requiring efficient air movement and evaporative cooling. Featuring a copper-wound motor and adjustable mist output, its wall-mounted configuration helps preserve valuable floor space while providing elevated air circulation across designated areas.",
+        "keyFeatures": [
+            "Copper-Wound Motor",
+            "Fine Mist Cooling Technology",
+            "Adjustable Mist Output",
+            "Space-Saving Wall-Mounted Design"
+        ],
+        "specs_table": [
+            ("Model Designation", "BT156 (26\" / 650mm)"),
+            ("Operating Voltage / Frequency", "220-240V ~ 50/60 Hz (Single Phase AC)"),
+            ("Cooling Principle", "Centrifugal Ultra-Fine Water Atomiser (No Clogging Nozzles)"),
+            ("Motor Specification", "Sealed Water-Resistant Copper-Wound Motor"),
+            ("Regulation & Control", "Adjustable Mist Output Volume & 3-Speed Airflow Adjustment"),
+            ("Configuration", "Space-Saving Heavy-Duty Wall-Mounted Assembly"),
+            ("Recommended Applications", "Commercial Terraces, Workshops, Warehouses, Semi-Outdoor Zones")
+        ]
+    },
+    {
+        "category": "Weatherproof Solutions",
+        "name": "BLIT Isolator Switches",
+        "models": "20A DP | 32A | 45A DP | 63A",
+        "img": "assets/products/weatherproof/isolator.webp",
+        "desc": "Durable double-pole isolator switches engineered for dependable electrical isolation, convenient operation, and reliable power control.",
+        "overview": "BLIT Isolator Switches are designed to provide dependable electrical isolation and control across residential, commercial, and professional environments. Combining durable construction with practical functionality, the range offers reliable switching solutions for suitable fixed electrical appliances and electrical installations. Featuring double-pole switching mechanisms, BLIT Isolators allow simultaneous switching of live and neutral conductors for effective circuit isolation.",
+        "keyFeatures": [
+            "Double-Pole Switching",
+            "Durable Construction",
+            "Multiple Current Ratings",
+            "Convenient Rocker Operation"
+        ],
+        "specs_table": [
+            ("Available Current Ratings", "20A DP | 32A | 45A DP | 63A"),
+            ("Switching Mechanism", "Double-Pole Simultaneous Live & Neutral Isolation"),
+            ("Operating Voltage", "250V~ / 415V~ AC 50/60 Hz"),
+            ("Enclosure Protection", "Weatherproof & Impact-Resistant Housing"),
+            ("Operation", "Convenient Ergonomic Rocker / Lockable Rotary Control"),
+            ("Recommended Applications", "HVAC Units, Water Heaters, Fixed Appliances, Industrial Machinery")
         ]
     },
     {

@@ -84,7 +84,7 @@ pdf.cell(170, 8, 'IP55 SPLASHPROOF WIRING ACCESSORIES', 0, 1, 'L')
 pdf.set_font('Helvetica', '', 9.5)
 pdf.set_text_color(71, 85, 105)
 pdf.set_x(20)
-pdf.cell(170, 6, 'Built for Everyday Exterior Safety, Balconies, Garages & Semi-Sheltered Utility Zones', 0, 1, 'L')
+pdf.cell(170, 6, 'Protected. Practical. Versatile. - Switches and Socket Covers for Sheltered Spaces', 0, 1, 'L')
 pdf.ln(8)
 
 for cat in IP55_CATEGORIES:

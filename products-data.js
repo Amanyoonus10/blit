@@ -1572,7 +1572,7 @@ export const PRODUCTS_DATA = [
           "Convenient Rocker Operation"
         ],
         specs: ["Double-Pole Switching", "Durable Construction", "Multiple Current Ratings", "Convenient Rocker Operation"],
-        datasheet: "/assets/catalogues/BLIT_IP66_Range_Catalogue_2026.pdf",
+        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Isolator_Switches.pdf",
         range: "Isolator"
       }
     ]
@@ -1804,7 +1804,7 @@ export const PRODUCTS_DATA = [
           "Adjustable Height & Three-Speed Control"
         ],
         specs: ["24\" / 26\" / 30\" Sizes", "Copper-Wound Motor", "3-Blade Design"],
-        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Industrial_Stand_Fan_3_Blade.pdf",
+        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Industrial_Stand_Fan.pdf",
         range: "Stand Fan 3 Blade"
       },
       {
@@ -1820,7 +1820,7 @@ export const PRODUCTS_DATA = [
           "Oscillating & Space-Saving Design"
         ],
         specs: ["24\" / 26\" / 30\" Sizes", "Copper-Wound Motor", "Wall-Mount Bracket"],
-        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Industrial_Wall_Fan_3_Blade.pdf",
+        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Industrial_Wall_Fan.pdf",
         range: "Wall Fan 3 Blade"
       },
       {
@@ -1836,7 +1836,7 @@ export const PRODUCTS_DATA = [
           "Stable & Adjustable Pedestal Stand"
         ],
         specs: ["24\" / 30\" Sizes", "High-Airflow Two-Blade", "Pedestal Stand"],
-        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Heavy_Duty_Industrial_Stand_Fan_2_Blade.pdf",
+        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Heavy_Duty_Stand_Fan.pdf",
         range: "Stand Fan 2 Blade"
       },
       {
@@ -1852,7 +1852,7 @@ export const PRODUCTS_DATA = [
           "Space-Saving Wall-Mounted Design"
         ],
         specs: ["24\" / 30\" Sizes", "High-Airflow Two-Blade", "Wall Bracket"],
-        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Heavy_Duty_Industrial_Wall_Fan_2_Blade.pdf",
+        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Heavy_Duty_Wall_Fan.pdf",
         range: "Wall Fan 2 Blade"
       },
       {
@@ -1868,7 +1868,7 @@ export const PRODUCTS_DATA = [
           "Freestanding Pedestal Design"
         ],
         specs: ["24\" Size", "Copper-Wound Motor", "Fine Mist Cooling", "Freestanding Pedestal"],
-        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Mist_Fan_Series.pdf",
+        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Mist_Stand_Fan.pdf",
         range: "Mist Stand Fan"
       },
       {
@@ -1884,7 +1884,7 @@ export const PRODUCTS_DATA = [
           "Space-Saving Wall-Mounted Design"
         ],
         specs: ["26\" Size", "Copper-Wound Motor", "Fine Mist Cooling", "Wall-Mounted Design"],
-        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Mist_Fan_Series.pdf",
+        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Mist_Wall_Fan.pdf",
         range: "Mist Wall Fan"
       },
       {
