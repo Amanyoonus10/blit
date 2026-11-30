@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Become a BLIT Distributor | Blit Electric</title>
+  <meta name="description" content="Apply to become an authorised BLIT distributor or dealer. Partner with BLIT to supply architectural switches, sockets, weatherproof solutions, and industrial hardware.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .bad-hero {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #334155 100%);
+      color: #FFFFFF;
+      padding: 68px 0 56px;
+    }
+    .bad-hero h1 {
+      font-family: var(--font-heading);
+      font-size: 42px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 14px;
+      color: #FFFFFF;
+    }
+    .bad-hero p {
+      font-size: 16.5px;
+      color: #CBD5E1;
+      max-width: 680px;
+      line-height: 1.65;
+    }
+    .bad-section {
+      background: #FBF9F5;
+      padding: 56px 0 80px;
+    }
+    .bad-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .bad-why-card {
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 20px;
+      padding: 36px 32px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.03);
+    }
+    .bad-why-card h2 {
+      font-family: var(--font-heading);
+      font-size: 24px;
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 14px;
+    }
+    .bad-why-card p {
+      font-size: 14.5px;
+      color: #475569;
+      line-height: 1.65;
+      margin-bottom: 24px;
+    }
+    .bad-benefit-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .bad-benefit-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .bad-benefit-icon {
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      border-radius: 10px;
+      background: rgba(138, 11, 14, 0.08);
+      color: #8A0B0E;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .bad-benefit-item h4 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 2px;
+    }
+    .bad-benefit-item span {
+      font-size: 13.5px;
+      color: #64748B;
+      line-height: 1.5;
+      display: block;
+    }
+    .bad-form-card {
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 20px;
+      padding: 36px 34px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    }
+    .bad-form-card h2 {
+      font-family: var(--font-heading);
+      font-size: 24px;
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 22px;
+    }
+    .bad-form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .bad-field {
+      margin-bottom: 16px;
+    }
+    .bad-form-row .bad-field {
+      margin-bottom: 0;
+    }
+    .bad-field label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 6px;
+    }
+    .bad-field input,
+    .bad-field select,
+    .bad-field textarea {
+      width: 100%;
+      background: #FBF9F5;
+      border: 1px solid #E2E8F0;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 14px;
+      color: #111827;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    .bad-field input:focus,
+    .bad-field select:focus,
+    .bad-field textarea:focus {
+      border-color: #8A0B0E;
+      background: #FFFFFF;
+    }
+    .bad-submit-btn {
+      width: 100%;
+      background: #8A0B0E;
+      color: #FFFFFF;
+      border: none;
+      padding: 15px 24px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      margin-top: 8px;
+      box-shadow: 0 8px 20px rgba(138, 11, 14, 0.22);
+    }
+    .bad-submit-btn:hover {
+      background: #FF1A1A;
+      transform: translateY(-1px);
+    }
+    @media (max-width: 900px) {
+      .bad-grid {
+        grid-template-columns: 1fr;
+      }
+      .bad-form-row {
+        grid-template-columns: 1fr;
+      }
+      .bad-hero h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-area">
+        <a href="./index.html" class="logo flex-logo" style="text-decoration: none;">
+          <img src="./assets/blit_logo_white.png" alt="Blit Electric" class="header-logo-img">
+        </a>
+      </div>
+
+      <nav class="nav-menu-wrapper">
+        <ul class="nav-links">
+          <li><a href="./index.html#products" class="category-item"><span>All Categories &amp; Collections</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./switches.html" class="category-item"><span>Switches &amp; Sockets</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./weatherproof.html" class="category-item"><span>Weatherproof IP66</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./installation-boxes.html" class="category-item"><span>Installation Boxes</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./wiring-accessories.html" class="category-item"><span>Wiring Accessories</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./cable-management.html" class="category-item"><span>Cable Management</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./cable-termination.html" class="category-item"><span>Cable Termination</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./air-ventilation.html" class="category-item"><span>Air &amp; Ventilation</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./insect-killer.html" class="category-item"><span>Insect Killers</span><span class="nav-arrow">→</span></a></li>
+        </ul>
+        <div style="width: 100%; margin-top: 6px;">
+          <a href="./distribution-network.html" class="mobile-dist-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Find a Distributor</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="contact-actions" style="display: flex; align-items: center; gap: 16px;">
+        <a href="./distribution-network.html" class="quote-btn" style="background-color: #FFFFFF !important; color: #8A0B0E !important; font-weight: 700; gap: 8px; padding: 10px 22px; border-radius: 30px; display: inline-flex; align-items: center; text-decoration: none;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Find a Distributor</span>
+        </a>
+      </div>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bad-hero">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+      <h1>Become a BLIT Distributor</h1>
+      <p>Partner with BLIT Electric to bring refined, dependable electrical hardware, switches, sockets, and industrial solutions to your regional market.</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="bad-section">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+      <div class="bad-grid">
+
+        <!-- Why Partner with BLIT -->
+        <div class="bad-why-card">
+          <h2>Why Partner with BLIT</h2>
+          <p>We build long-term commercial partnerships with established electrical wholesalers, importers, and project suppliers across key international markets.</p>
+          <ul class="bad-benefit-list">
+            <li class="bad-benefit-item">
+              <div class="bad-benefit-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div>
+                <h4>Comprehensive Product Portfolio</h4>
+                <span>Eight coordinated categories covering switches, sockets, weatherproof accessories, cable management, and ventilation.</span>
+              </div>
+            </li>
+            <li class="bad-benefit-item">
+              <div class="bad-benefit-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div>
+                <h4>Consistent Quality Standards</h4>
+                <span>Engineered for modern residential, commercial, and industrial environments with dependable specifications.</span>
+              </div>
+            </li>
+            <li class="bad-benefit-item">
+              <div class="bad-benefit-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <div>
+                <h4>Dedicated Partner Support</h4>
+                <span>Direct commercial coordination, technical documentation, and regional supply support from our head office.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Application Form -->
+        <div class="bad-form-card">
+          <h2>Distributor Application Form</h2>
+          <form id="distributor-application-form" onsubmit="event.preventDefault(); alert('Thank you for your interest in partnering with BLIT. Our team will review your application and respond shortly.'); this.reset();">
+            <div class="bad-form-row">
+              <div class="bad-field">
+                <label for="company-name">Company Name *</label>
+                <input type="text" id="company-name" required placeholder="e.g., Gulf Electrical Trading LLC">
+              </div>
+              <div class="bad-field">
+                <label for="contact-person">Contact Person *</label>
+                <input type="text" id="contact-person" required placeholder="Full name">
+              </div>
+            </div>
+
+            <div class="bad-form-row">
+              <div class="bad-field">
+                <label for="business-email">Business Email *</label>
+                <input type="email" id="business-email" required placeholder="name@company.com">
+              </div>
+              <div class="bad-field">
+                <label for="phone-whatsapp">Phone / WhatsApp *</label>
+                <input type="tel" id="phone-whatsapp" required placeholder="+971 50 000 0000">
+              </div>
+            </div>
+
+            <div class="bad-form-row">
+              <div class="bad-field">
+                <label for="country-region">Country / Region *</label>
+                <input type="text" id="country-region" required placeholder="e.g., UAE, Oman, United Kingdom">
+              </div>
+              <div class="bad-field">
+                <label for="business-type">Business Type *</label>
+                <select id="business-type" required>
+                  <option value="">Select business type...</option>
+                  <option value="distributor">Authorised Distributor</option>
+                  <option value="dealer">Authorised Dealer / Stockist</option>
+                  <option value="project-supplier">MEP / Project Supplier</option>
+                  <option value="retail-chain">Electrical Retail Group</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="bad-field">
+              <label for="company-details">Company Profile / Details *</label>
+              <textarea id="company-details" rows="4" required placeholder="Share your company overview, distribution reach, showroom or warehouse capacity, and target markets..."></textarea>
+            </div>
+
+            <button type="submit" class="bad-submit-btn">Submit Application</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="./index.html" style="display: inline-block; text-decoration: none;">
+          <img src="./assets/blit_logo_white.png" alt="Blit Electric" class="footer-logo-img">
+        </a>
+        <p class="footer-desc">BLIT is a premium electrical brand defined by refined design, dependable performance, and a commitment to quality. Created for modern residential, commercial, and industrial environments, BLIT brings together functionality, consistency, and lasting confidence across a thoughtfully developed range of electrical solutions.</p>
+      </div>
+      <div class="footer-links">
+        <h4 class="footer-title">Products</h4>
+        <a href="./switches.html">Switches &amp; Sockets</a>
+        <a href="./weatherproof.html">Weatherproof Products</a>
+        <a href="./wiring-accessories.html">Wiring Accessories</a>
+        <a href="./cable-management.html">Cable Management</a>
+        <a href="./cable-termination.html">Cable Termination</a>
+        <a href="./installation-boxes.html">Installation Boxes</a>
+        <a href="./air-ventilation.html">Air &amp; Ventilation</a>
+        <a href="./insect-killer.html">Insect Killer</a>
+      </div>
+      <div class="footer-links">
+        <h4 class="footer-title">Company</h4>
+        <a href="./about.html">About BLIT</a>
+        <a href="./distribution-network.html">Distribution Network</a>
+        <a href="./contact.html">Contact Us</a>
+        <h4 class="footer-title" style="margin-top: 28px;">Partnerships</h4>
+        <a href="./become-a-distributor.html">Become a Distributor</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./nav.js" type="module"></script>
+</body>
+</html>

@@ -1295,8 +1295,8 @@ function initWhereToBuy() {
     document.body.style.overflow = '';
   };
 
-  // Bind trigger buttons & links for distributor locator modal
-  document.querySelectorAll('.open-distributor-modal, a[href*="#distributor"], .quote-btn').forEach(btn => {
+  // Bind trigger buttons & links for distributor locator modal (only explicit modal triggers)
+  document.querySelectorAll('.open-distributor-modal').forEach(btn => {
     btn.addEventListener('click', openDistributorModal);
   });
 
@@ -1311,7 +1311,7 @@ function initWhereToBuy() {
   }
 
   // Bind trigger buttons & links for become distributor modal
-  document.querySelectorAll('.open-partner-modal, a[href*="#become-distributor"]').forEach(btn => {
+  document.querySelectorAll('.open-partner-modal').forEach(btn => {
     btn.addEventListener('click', openPartnerModal);
   });
 

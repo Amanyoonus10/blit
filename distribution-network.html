@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLIT Distribution Network | Blit Electric</title>
+  <meta name="description" content="Connect with BLIT through our head office, authorised distributors and dealers across key markets including UAE, Oman, and the United Kingdom.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="preconnect" href="https://a.tile.openstreetmap.fr" crossorigin>
+  <link rel="preconnect" href="https://b.tile.openstreetmap.fr" crossorigin>
+  <link rel="preconnect" href="https://c.tile.openstreetmap.fr" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .dn-page-hero {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #334155 100%);
+      color: #FFFFFF;
+      padding: 64px 0 54px;
+    }
+    .dn-page-hero h1 {
+      font-family: var(--font-heading);
+      font-size: 42px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 14px;
+      color: #FFFFFF;
+    }
+    .dn-page-hero p {
+      font-size: 16.5px;
+      color: #CBD5E1;
+      max-width: 680px;
+      line-height: 1.6;
+    }
+    .dn-main-section {
+      background: #FBF9F5;
+      padding: 40px 0 70px;
+    }
+    .dn-filter-bar {
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 16px;
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.4fr;
+      gap: 16px;
+      margin-bottom: 24px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+    }
+    .dn-filter-group label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: #64748B;
+      margin-bottom: 6px;
+    }
+    .dn-filter-group select,
+    .dn-filter-group input {
+      width: 100%;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 14px;
+      color: #111827;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    .dn-filter-group select:focus,
+    .dn-filter-group input:focus {
+      border-color: #8A0B0E;
+    }
+    .dn-map-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .dn-map-tab {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      color: #334155;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 9px 20px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .dn-map-tab:hover {
+      border-color: #8A0B0E;
+      color: #8A0B0E;
+    }
+    .dn-map-tab.active {
+      background: #8A0B0E;
+      border-color: #8A0B0E;
+      color: #FFFFFF;
+    }
+    .dn-split-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1.25fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .dn-cards-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .dn-card {
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 14px;
+      padding: 20px 22px;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+    }
+    .dn-card:hover,
+    .dn-card.active {
+      border-color: #8A0B0E;
+      box-shadow: 0 10px 24px rgba(138, 11, 14, 0.08);
+    }
+    .dn-card-designation {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      background: rgba(138, 11, 14, 0.08);
+      color: #8A0B0E;
+    }
+    .dn-card-designation.head-office {
+      background: #0F172A;
+      color: #FFFFFF;
+    }
+    .dn-card h3 {
+      font-family: var(--font-heading);
+      font-size: 19px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 10px;
+    }
+    .dn-card-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.5px;
+      color: #475569;
+      margin-bottom: 14px;
+    }
+    .dn-card-meta span {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.45;
+    }
+    .dn-card-meta a {
+      color: #1E293B;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .dn-card-meta a:hover {
+      color: #8A0B0E;
+      text-decoration: underline;
+    }
+    .dn-view-map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      color: #0F172A;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .dn-view-map-btn:hover {
+      background: #8A0B0E;
+      border-color: #8A0B0E;
+      color: #FFFFFF;
+    }
+    .dn-map-box {
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 600px;
+      position: sticky;
+      top: 100px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+    }
+    #where-to-buy-map {
+      width: 100%;
+      height: 100%;
+    }
+    .dn-bottom-cta {
+      margin-top: 48px;
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 20px;
+      padding: 36px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    }
+    .dn-bottom-cta h2 {
+      font-family: var(--font-heading);
+      font-size: 24px;
+      font-weight: 800;
+      color: #111827;
+      margin: 0;
+    }
+    .dn-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #8A0B0E;
+      color: #FFFFFF;
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 8px 20px rgba(138, 11, 14, 0.25);
+    }
+    .dn-cta-btn:hover {
+      background: #FF1A1A;
+      transform: translateY(-2px);
+    }
+    @media (max-width: 960px) {
+      .dn-filter-bar {
+        grid-template-columns: 1fr;
+      }
+      .dn-split-grid {
+        grid-template-columns: 1fr;
+      }
+      .dn-map-box {
+        height: 380px;
+        position: static;
+      }
+      .dn-page-hero h1 {
+        font-size: 32px;
+      }
+      .dn-bottom-cta {
+        padding: 28px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-area">
+        <a href="./index.html" class="logo flex-logo" style="text-decoration: none;">
+          <img src="./assets/blit_logo_white.png" alt="Blit Electric" class="header-logo-img">
+        </a>
+      </div>
+
+      <nav class="nav-menu-wrapper">
+        <ul class="nav-links">
+          <li><a href="./index.html#products" class="category-item"><span>All Categories &amp; Collections</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./switches.html" class="category-item"><span>Switches &amp; Sockets</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./weatherproof.html" class="category-item"><span>Weatherproof IP66</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./installation-boxes.html" class="category-item"><span>Installation Boxes</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./wiring-accessories.html" class="category-item"><span>Wiring Accessories</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./cable-management.html" class="category-item"><span>Cable Management</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./cable-termination.html" class="category-item"><span>Cable Termination</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./air-ventilation.html" class="category-item"><span>Air &amp; Ventilation</span><span class="nav-arrow">→</span></a></li>
+          <li><a href="./insect-killer.html" class="category-item"><span>Insect Killers</span><span class="nav-arrow">→</span></a></li>
+        </ul>
+        <div style="width: 100%; margin-top: 6px;">
+          <a href="./distribution-network.html" class="mobile-dist-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Find a Distributor</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="contact-actions" style="display: flex; align-items: center; gap: 16px;">
+        <a href="./distribution-network.html" class="quote-btn" style="background-color: #FFFFFF !important; color: #8A0B0E !important; font-weight: 700; gap: 8px; padding: 10px 22px; border-radius: 30px; display: inline-flex; align-items: center; text-decoration: none;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Find a Distributor</span>
+        </a>
+      </div>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="dn-page-hero">
+    <div class="container" style="max-width: 1240px; margin: 0 auto; padding: 0 24px;">
+      <h1>BLIT Distribution Network</h1>
+      <p>Connect with BLIT through our head office, authorised distributors and dealers across key markets.</p>
+    </div>
+  </section>
+
+  <!-- Main Directory & Map -->
+  <section class="dn-main-section">
+    <div class="container" style="max-width: 1240px; margin: 0 auto; padding: 0 24px;">
+
+      <!-- Filter Bar: Select Country, Select City / Area, Search Box -->
+      <div class="dn-filter-bar">
+        <div class="dn-filter-group">
+          <label for="dn-country-select">Select Country</label>
+          <select id="dn-country-select">
+            <option value="all">All Countries</option>
+            <option value="UAE">UAE</option>
+            <option value="Oman">Oman</option>
+            <option value="United Kingdom">United Kingdom</option>
+          </select>
+        </div>
+        <div class="dn-filter-group">
+          <label for="dn-city-select">Select City / Area</label>
+          <select id="dn-city-select">
+            <option value="all">All Cities / Areas</option>
+          </select>
+        </div>
+        <div class="dn-filter-group">
+          <label for="dn-search-input">Search</label>
+          <input type="text" id="dn-search-input" placeholder="Search distributor, dealer or location...">
+        </div>
+      </div>
+
+      <!-- Map Tabs: All, UAE, Oman, United Kingdom -->
+      <div class="dn-map-tabs" id="dn-map-tabs">
+        <button type="button" class="dn-map-tab active" data-country="all">All</button>
+        <button type="button" class="dn-map-tab" data-country="UAE">UAE</button>
+        <button type="button" class="dn-map-tab" data-country="Oman">Oman</button>
+        <button type="button" class="dn-map-tab" data-country="United Kingdom">United Kingdom</button>
+      </div>
+
+      <!-- Split Directory & Interactive Map -->
+      <div class="dn-split-grid">
+        <div class="dn-cards-list" id="dn-cards-container"></div>
+        <div class="dn-map-box">
+          <div id="where-to-buy-map"></div>
+        </div>
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="dn-bottom-cta">
+        <h2>Interested in becoming a BLIT distribution partner?</h2>
+        <a href="./become-a-distributor.html" class="dn-cta-btn">Become a Distributor →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="./index.html" style="display: inline-block; text-decoration: none;">
+          <img src="./assets/blit_logo_white.png" alt="Blit Electric" class="footer-logo-img">
+        </a>
+        <p class="footer-desc">BLIT is a premium electrical brand defined by refined design, dependable performance, and a commitment to quality. Created for modern residential, commercial, and industrial environments, BLIT brings together functionality, consistency, and lasting confidence across a thoughtfully developed range of electrical solutions.</p>
+      </div>
+      <div class="footer-links">
+        <h4 class="footer-title">Products</h4>
+        <a href="./switches.html">Switches &amp; Sockets</a>
+        <a href="./weatherproof.html">Weatherproof Products</a>
+        <a href="./wiring-accessories.html">Wiring Accessories</a>
+        <a href="./cable-management.html">Cable Management</a>
+        <a href="./cable-termination.html">Cable Termination</a>
+        <a href="./installation-boxes.html">Installation Boxes</a>
+        <a href="./air-ventilation.html">Air &amp; Ventilation</a>
+        <a href="./insect-killer.html">Insect Killer</a>
+      </div>
+      <div class="footer-links">
+        <h4 class="footer-title">Company</h4>
+        <a href="./about.html">About BLIT</a>
+        <a href="./distribution-network.html">Distribution Network</a>
+        <a href="./contact.html">Contact Us</a>
+        <h4 class="footer-title" style="margin-top: 28px;">Partnerships</h4>
+        <a href="./become-a-distributor.html">Become a Distributor</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="./nav.js" type="module"></script>
+  <script type="module">
+    const PARTNERS = [
+      {
+        id: 'wellvolt-dubai',
+        name: 'Wellvolt Trading LLC',
+        designation: 'Authorised BLIT Distributor',
+        isHeadOffice: false,
+        country: 'UAE',
+        city: 'Dubai, UAE',
+        address: 'Dubai, UAE',
+        email: 'info@wellvolttrading.com',
+        lat: 25.2697,
+        lng: 55.3095
+      },
+      {
+        id: 'finetools-dubai',
+        name: 'Finetools',
+        designation: 'Authorised BLIT Dealer',
+        isHeadOffice: false,
+        country: 'UAE',
+        city: 'Dubai, UAE',
+        address: 'Dubai, UAE',
+        email: 'sales@finetools.ae',
+        lat: 25.2712,
+        lng: 55.3068
+      },
+      {
+        id: 'supreme-dubai',
+        name: 'Supreme',
+        designation: 'Authorised BLIT Dealer',
+        isHeadOffice: false,
+        country: 'UAE',
+        city: 'Dubai, UAE',
+        address: 'Dubai, UAE',
+        email: 'info@supremedubai.ae',
+        lat: 25.2675,
+        lng: 55.3125
+      },
+      {
+        id: 'delta-dubai',
+        name: 'Delta',
+        designation: 'Authorised BLIT Dealer',
+        isHeadOffice: false,
+        country: 'UAE',
+        city: 'Dubai, UAE',
+        address: 'Dubai, UAE',
+        email: 'info@deltaelectrical.ae',
+        lat: 25.2580,
+        lng: 55.3200
+      },
+      {
+        id: 'smart-building-oman',
+        name: 'Smart Building',
+        designation: 'Authorised BLIT Distributor',
+        isHeadOffice: false,
+        country: 'Oman',
+        city: 'Muscat, Oman',
+        address: 'Muscat, Oman',
+        email: 'info@smartbuilding.om',
+        lat: 23.5880,
+        lng: 58.3829
+      },
+      {
+        id: 'blit-head-office',
+        name: 'BLIT Head Office',
+        designation: 'Head Office',
+        isHeadOffice: true,
+        country: 'United Kingdom',
+        city: 'London, United Kingdom',
+        address: 'London, United Kingdom',
+        email: 'info@blitelectric.com',
+        lat: 51.5074,
+        lng: -0.1278
+      }
+    ];
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const countrySelect = document.getElementById('dn-country-select');
+      const citySelect = document.getElementById('dn-city-select');
+      const searchInput = document.getElementById('dn-search-input');
+      const tabs = document.querySelectorAll('.dn-map-tab');
+      const cardsContainer = document.getElementById('dn-cards-container');
+
+      let activeCountry = 'all';
+      let activeCity = 'all';
+      let searchQuery = '';
+      let activePartnerId = null;
+      let leafletMap = null;
+      const markerMap = new Map();
+
+      const populateCities = () => {
+        const subset = activeCountry === 'all'
+          ? PARTNERS
+          : PARTNERS.filter(p => p.country === activeCountry);
+        const cities = [...new Set(subset.map(p => p.city))];
+        citySelect.innerHTML = '<option value="all">All Cities / Areas</option>';
+        cities.forEach(city => {
+          const opt = document.createElement('option');
+          opt.value = city;
+          opt.textContent = city;
+          citySelect.appendChild(opt);
+        });
+        if (!cities.includes(activeCity)) {
+          activeCity = 'all';
+        }
+        citySelect.value = activeCity;
+      };
+
+      const getFiltered = () => {
+        return PARTNERS.filter(p => {
+          if (activeCountry !== 'all' && p.country !== activeCountry) return false;
+          if (activeCity !== 'all' && p.city !== activeCity) return false;
+          if (searchQuery) {
+            const q = searchQuery.toLowerCase();
+            const hay = `${p.name} ${p.designation} ${p.address} ${p.city} ${p.country}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+      };
+
+      const focusOnMap = (id) => {
+        activePartnerId = id;
+        document.querySelectorAll('.dn-card').forEach(c => {
+          c.classList.toggle('active', c.dataset.id === id);
+        });
+        const partner = PARTNERS.find(p => p.id === id);
+        if (partner && leafletMap) {
+          leafletMap.setView([partner.lat, partner.lng], 13, { animate: true });
+          const marker = markerMap.get(id);
+          if (marker) marker.openPopup();
+        }
+      };
+
+      const renderCards = (items) => {
+        if (!items.length) {
+          cardsContainer.innerHTML = `
+            <div class="dn-card" style="text-align: center; padding: 40px 24px;">
+              <p style="color: #64748B; font-size: 15px;">No locations match your current filter.</p>
+            </div>
+          `;
+          return;
+        }
+        cardsContainer.innerHTML = items.map(p => `
+          <div class="dn-card ${activePartnerId === p.id ? 'active' : ''}" data-id="${p.id}">
+            <span class="dn-card-designation ${p.isHeadOffice ? 'head-office' : ''}">${p.designation}</span>
+            <h3>${p.name}</h3>
+            <div class="dn-card-meta">
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8A0B0E" stroke-width="2" style="flex-shrink:0; margin-top:2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                ${p.address}
+              </span>
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8A0B0E" stroke-width="2" style="flex-shrink:0; margin-top:2px;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <a href="mailto:${p.email}">${p.email}</a>
+              </span>
+            </div>
+            <button type="button" class="dn-view-map-btn" data-id="${p.id}">
+              View on Map →
+            </button>
+          </div>
+        `).join('');
+
+        cardsContainer.querySelectorAll('.dn-view-map-btn').forEach(btn => {
+          btn.addEventListener('click', () => focusOnMap(btn.dataset.id));
+        });
+      };
+
+      const updateMarkers = (items, fitBounds = true) => {
+        if (!leafletMap) return;
+        markerMap.forEach(m => leafletMap.removeLayer(m));
+        markerMap.clear();
+        if (!items.length) return;
+
+        const bounds = L.latLngBounds();
+        items.forEach(p => {
+          const pinIcon = L.divIcon({
+            className: 'blit-custom-pin',
+            html: `<div style="width:28px;height:28px;border-radius:50% 50% 50% 0;background:${p.isHeadOffice ? '#0F172A' : '#8A0B0E'};transform:rotate(-45deg);border:2px solid #FFFFFF;box-shadow:0 4px 10px rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;"><div style="width:8px;height:8px;border-radius:50%;background:#FFFFFF;transform:rotate(45deg);"></div></div>`,
+            iconSize: [28, 28],
+            iconAnchor: [14, 28],
+            popupAnchor: [0, -28]
+          });
+          const marker = L.marker([p.lat, p.lng], { icon: pinIcon }).addTo(leafletMap);
+          marker.bindPopup(`
+            <div style="font-family:Poppins,sans-serif;padding:4px 2px;">
+              <div style="font-size:11px;font-weight:700;color:${p.isHeadOffice ? '#0F172A' : '#8A0B0E'};text-transform:uppercase;margin-bottom:4px;">${p.designation}</div>
+              <div style="font-size:15px;font-weight:700;color:#111827;margin-bottom:4px;">${p.name}</div>
+              <div style="font-size:12.5px;color:#475569;margin-bottom:4px;">${p.address}</div>
+              <div style="font-size:12.5px;"><a href="mailto:${p.email}" style="color:#8A0B0E;text-decoration:none;font-weight:600;">${p.email}</a></div>
+            </div>
+          `);
+          markerMap.set(p.id, marker);
+          bounds.extend([p.lat, p.lng]);
+        });
+
+        if (fitBounds) {
+          if (items.length === 1) {
+            leafletMap.setView([items[0].lat, items[0].lng], 12);
+          } else {
+            leafletMap.fitBounds(bounds, { padding: [45, 45], maxZoom: 12 });
+          }
+        }
+      };
+
+      const applyFilters = (fit = true) => {
+        const filtered = getFiltered();
+        renderCards(filtered);
+        updateMarkers(filtered, fit);
+      };
+
+      const syncCountry = (country) => {
+        activeCountry = country;
+        countrySelect.value = country;
+        tabs.forEach(t => t.classList.toggle('active', t.dataset.country === country));
+        populateCities();
+        applyFilters(true);
+      };
+
+      countrySelect.addEventListener('change', (e) => syncCountry(e.target.value));
+      citySelect.addEventListener('change', (e) => {
+        activeCity = e.target.value;
+        applyFilters(true);
+      });
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim();
+        applyFilters(true);
+      });
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => syncCountry(tab.dataset.country));
+      });
+
+      const initMap = () => {
+        if (typeof L === 'undefined') {
+          setTimeout(initMap, 120);
+          return;
+        }
+        leafletMap = L.map('where-to-buy-map', {
+          scrollWheelZoom: false,
+          zoomControl: true
+        }).setView([25.2048, 55.2708], 5);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png', {
+          attribution: '&copy; OpenStreetMap contributors',
+          subdomains: 'abc',
+          maxZoom: 19
+        }).addTo(leafletMap);
+
+        applyFilters(true);
+      };
+
+      populateCities();
+      renderCards(PARTNERS);
+      initMap();
+    });
+  </script>
+</body>
+</html>

@@ -1427,24 +1427,24 @@ export const PRODUCTS_DATA = [
     name: "Weatherproof Solutions",
     items: [
       {
-        name: "IP66 1-Gang 2-Way Weatherproof Switch (BTAG3012WHI)",
+        name: "IP66 10A 1-Gang 2-Way Weatherproof Switch (BTAG3012WHI)",
         img: "/assets/products/weatherproof/BTAG3012WHI.webp?v=8",
-        desc: "20AX 250V~ 1-Gang 2-Way IP66 weatherproof outdoor switch with heavy-duty gasket seal and UV-stabilized casing (Model BTAG3012WHI).",
-        specs: ["IP66 Waterproof & Dustproof", "20AX 250V~ Rated", "BS EN 60669-1 Compliant"],
+        desc: "10A 250V~ 1-Gang 2-Way IP66 weatherproof outdoor switch with heavy-duty gasket seal and UV-stabilized casing (Model BTAG3012WHI).",
+        specs: ["IP66 Waterproof & Dustproof", "10A 250V~ Rated", "BS EN 60669-1 Compliant"],
         range: "IP66 Switch"
       },
       {
-        name: "IP66 2-Gang 2-Way Weatherproof Switch (BTAG3022WHI)",
+        name: "IP66 10A 2-Gang 2-Way Weatherproof Switch (BTAG3022WHI)",
         img: "/assets/products/weatherproof/BTAG3022WHI.webp?v=8",
-        desc: "20AX 250V~ 2-Gang 2-Way IP66 weatherproof dual rocker switch for independent outdoor lighting circuits (Model BTAG3022WHI).",
-        specs: ["IP66 Waterproof & Dustproof", "Dual 20AX Circuits", "BS EN 60669-1 Compliant"],
+        desc: "10A 250V~ 2-Gang 2-Way IP66 weatherproof dual rocker switch for independent outdoor lighting circuits (Model BTAG3022WHI).",
+        specs: ["IP66 Waterproof & Dustproof", "Dual 10A Circuits", "BS EN 60669-1 Compliant"],
         range: "IP66 Switch"
       },
       {
-        name: "IP66 1-Gang Intermediate Weatherproof Switch (BTAG3013WHI)",
+        name: "IP66 10A 1-Gang Intermediate Weatherproof Switch (BTAG3013WHI)",
         img: "/assets/products/weatherproof/BTAG3013WHI.webp?v=8",
-        desc: "20AX 250V~ 1-Gang Intermediate IP66 weatherproof cross-over switch for multi-point lighting control (Model BTAG3013WHI).",
-        specs: ["IP66 Waterproof & Dustproof", "20AX Intermediate Circuit", "BS EN 60669-1 Compliant"],
+        desc: "10A 250V~ 1-Gang Intermediate IP66 weatherproof cross-over switch for multi-point lighting control (Model BTAG3013WHI).",
+        specs: ["IP66 Waterproof & Dustproof", "10A Intermediate Circuit", "BS EN 60669-1 Compliant"],
         range: "IP66 Switch"
       },
       {
@@ -1560,10 +1560,19 @@ export const PRODUCTS_DATA = [
         range: "IP55"
       },
       {
-        name: "Outdoor Rotary Isolator",
+        name: "BLIT Isolator Switches",
+        models: "20A DP | 32A | 45A DP | 63A",
         img: "/assets/products/weatherproof/isolator.webp",
-        desc: "Outdoor rotary isolator switches with IP66 lockable handle, ensuring safe disconnection of air conditioning or heavy machinery.",
-        specs: ["IP66 Weatherproof", "Lockable Handle", "35A - 63A Ratings"],
+        desc: "Durable double-pole isolator switches engineered for dependable electrical isolation, convenient operation, and reliable power control.",
+        overview: "BLIT Isolator Switches are designed to provide dependable electrical isolation and control across residential, commercial, and professional environments. Combining durable construction with practical functionality, the range offers reliable switching solutions for suitable fixed electrical appliances and electrical installations.\n\nFeaturing double-pole switching mechanisms, BLIT Isolators allow simultaneous switching of live and neutral conductors for effective circuit isolation. Their robust construction and practical rocker design support convenient operation and dependable everyday performance. Available in different current ratings and BLIT switch ranges, the collection reflects the brand's commitment to quality, durability, and reliable electrical solutions.",
+        keyFeatures: [
+          "Double-Pole Switching",
+          "Durable Construction",
+          "Multiple Current Ratings",
+          "Convenient Rocker Operation"
+        ],
+        specs: ["Double-Pole Switching", "Durable Construction", "Multiple Current Ratings", "Convenient Rocker Operation"],
+        datasheet: "/assets/catalogues/BLIT_IP66_Range_Catalogue_2026.pdf",
         range: "Isolator"
       }
     ]
@@ -1783,7 +1792,7 @@ export const PRODUCTS_DATA = [
     name: "Air & Ventilation",
     items: [
       {
-        name: "BLIT Industrial Stand Fan – 3 Blade",
+        name: "BLIT Industrial Stand Fan",
         models: "BT100 – 24\" | BT102 – 26\" | BT101 – 30\"",
         img: "/assets/products/ventilation/industrial_stand_fan.webp",
         desc: "Heavy-duty industrial stand fan engineered for powerful air circulation, reliable performance, and versatile operation.",
@@ -1799,7 +1808,7 @@ export const PRODUCTS_DATA = [
         range: "Stand Fan 3 Blade"
       },
       {
-        name: "BLIT Industrial Wall Fan – 3 Blade",
+        name: "BLIT Industrial Wall Fan",
         models: "BT110 – 24\" | BT108 – 26\" | BT109 – 30\"",
         img: "/assets/products/ventilation/industrial_wall_fan.webp",
         desc: "Heavy-duty industrial wall fan delivering powerful airflow and reliable air circulation through a space-saving design.",
@@ -1815,7 +1824,7 @@ export const PRODUCTS_DATA = [
         range: "Wall Fan 3 Blade"
       },
       {
-        name: "BLIT Heavy-Duty Industrial Stand Fan – 2 Blade",
+        name: "BLIT Heavy-Duty Stand Fan",
         models: "BT271 – 24\" | BT273 – 30\"",
         img: "/assets/products/ventilation/industrial_stand_fan_2blade.webp?v=4",
         desc: "High-performance industrial stand fan featuring a heavy-duty two-blade design for powerful airflow and dependable operation.",
@@ -1831,7 +1840,7 @@ export const PRODUCTS_DATA = [
         range: "Stand Fan 2 Blade"
       },
       {
-        name: "BLIT Heavy-Duty Industrial Wall Fan – 2 Blade",
+        name: "BLIT Heavy-Duty Wall Fan",
         models: "BT275 – 24\" | BT277 – 30\"",
         img: "/assets/products/ventilation/industrial_wall_fan_2blade.webp?v=4",
         desc: "Heavy-duty wall-mounted industrial fan combining powerful two-blade airflow with durable construction and space-efficient installation.",
@@ -1847,20 +1856,36 @@ export const PRODUCTS_DATA = [
         range: "Wall Fan 2 Blade"
       },
       {
-        name: "BLIT Mist Fan Series",
-        models: "BT155 – 24\" | BT156 – 26\"",
-        img: "/assets/products/ventilation/mist_fan.webp?v=4",
-        desc: "Heavy-duty industrial mist fan combining powerful airflow with fine mist cooling for effective temperature control and enhanced comfort.",
-        overview: "The BLIT Mist Fan Series is designed to deliver effective cooling comfort through a combination of powerful air circulation and fine water mist dispersion. Developed for warm commercial, industrial, and suitable outdoor environments, the range provides a practical solution for improving comfort in spaces requiring enhanced air movement and evaporative cooling.\n\nEquipped with copper-wound motors and adjustable mist output, the range combines dependable airflow with flexible cooling functionality. Available in stand and wall-mounted configurations, BLIT Mist Fans accommodate different installation requirements while offering convenient operation and practical maintenance. The series reflects BLIT's focus on functional design, cooling performance, and versatile air circulation solutions.",
+        name: "BLIT Mist Stand Fan",
+        models: "BT155 – 24\"",
+        img: "/assets/products/ventilation/mist_fan_bt155.webp",
+        desc: "Heavy-duty mist stand fan combining powerful air circulation with fine mist cooling for enhanced comfort in warm environments.",
+        overview: "The BLIT Mist Stand Fan is designed to deliver effective cooling comfort through a combination of powerful airflow and fine water mist dispersion. Developed for warm commercial, industrial, and suitable outdoor environments, the range provides a practical solution for improving comfort through air circulation and evaporative cooling.\n\nEquipped with a copper-wound motor, the fan combines dependable airflow with adjustable mist output for flexible cooling operation. Its freestanding pedestal configuration allows convenient positioning across different working environments, making it suitable for applications requiring adaptable cooling solutions. The range reflects BLIT's focus on durability, practical functionality, and reliable air circulation.",
         keyFeatures: [
           "Copper-Wound Motor",
           "Fine Mist Cooling Technology",
           "Adjustable Mist Output",
-          "Stand & Wall-Mounted Options"
+          "Freestanding Pedestal Design"
         ],
-        specs: ["24\" / 26\" Sizes", "Fine Mist Cooling", "Adjustable Output"],
+        specs: ["24\" Size", "Copper-Wound Motor", "Fine Mist Cooling", "Freestanding Pedestal"],
         datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Mist_Fan_Series.pdf",
-        range: "Mist Fan"
+        range: "Mist Stand Fan"
+      },
+      {
+        name: "BLIT Mist Wall Fan",
+        models: "BT156 – 26\"",
+        img: "/assets/products/ventilation/mist_fan_bt156.webp",
+        desc: "Heavy-duty wall-mounted mist fan combining powerful airflow with fine mist cooling and space-saving installation.",
+        overview: "The BLIT Mist Wall Fan is engineered to provide effective cooling comfort through powerful air circulation and fine water mist dispersion. Designed for commercial, industrial, and suitable outdoor environments, the range offers a practical solution for improving comfort in spaces requiring efficient air movement and evaporative cooling.\n\nFeaturing a copper-wound motor and adjustable mist output, the fan combines dependable airflow with flexible cooling functionality. Its wall-mounted configuration helps preserve valuable floor space while providing elevated air circulation across designated areas. Designed for practical installation and convenient operation, the range delivers a dependable combination of mist cooling, functional design, and space-efficient performance.",
+        keyFeatures: [
+          "Copper-Wound Motor",
+          "Fine Mist Cooling Technology",
+          "Adjustable Mist Output",
+          "Space-Saving Wall-Mounted Design"
+        ],
+        specs: ["26\" Size", "Copper-Wound Motor", "Fine Mist Cooling", "Wall-Mounted Design"],
+        datasheet: "/assets/datasheets/BLIT_Technical_Sheet_BLIT_Mist_Fan_Series.pdf",
+        range: "Mist Wall Fan"
       },
       {
         name: "BLIT Super Duty Metal Exhaust Fan",
