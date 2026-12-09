@@ -15,9 +15,13 @@
   <link rel="stylesheet" href="./style.css">
   <style>
     .dn-page-hero {
-      background: linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #334155 100%);
+      position: relative;
+      background-color: #0F172A;
+      background-image: linear-gradient(90deg, rgba(11, 15, 25, 0.90) 0%, rgba(15, 23, 42, 0.68) 55%, rgba(15, 23, 42, 0.35) 100%), url('./assets/banners/network_banner_hero.webp');
+      background-size: cover;
+      background-position: center;
       color: #FFFFFF;
-      padding: 64px 0 54px;
+      padding: 84px 0 72px;
     }
     .dn-page-hero h1 {
       font-family: var(--font-heading);
@@ -366,9 +370,9 @@
           <label for="dn-country-select">Select Country</label>
           <select id="dn-country-select">
             <option value="all">All Countries</option>
+            <option value="United Kingdom">United Kingdom</option>
             <option value="UAE">UAE</option>
             <option value="Oman">Oman</option>
-            <option value="United Kingdom">United Kingdom</option>
           </select>
         </div>
         <div class="dn-filter-group">
@@ -383,12 +387,12 @@
         </div>
       </div>
 
-      <!-- Map Tabs: All, UAE, Oman, United Kingdom -->
+      <!-- Map Tabs: All, United Kingdom, UAE, Oman -->
       <div class="dn-map-tabs" id="dn-map-tabs">
         <button type="button" class="dn-map-tab active" data-country="all">All</button>
+        <button type="button" class="dn-map-tab" data-country="United Kingdom">United Kingdom</button>
         <button type="button" class="dn-map-tab" data-country="UAE">UAE</button>
         <button type="button" class="dn-map-tab" data-country="Oman">Oman</button>
-        <button type="button" class="dn-map-tab" data-country="United Kingdom">United Kingdom</button>
       </div>
 
       <!-- Split Directory & Interactive Map -->
@@ -444,52 +448,68 @@
   <script type="module">
     const PARTNERS = [
       {
+        id: 'blit-head-office',
+        name: 'BLIT Electric UK Ltd',
+        designation: 'BLIT Head Office',
+        isHeadOffice: true,
+        country: 'United Kingdom',
+        city: 'London, United Kingdom',
+        address: 'London, United Kingdom',
+        email: 'info@blitelectric.com',
+        lat: 51.5074,
+        lng: -0.1278
+      },
+      {
         id: 'wellvolt-dubai',
         name: 'Wellvolt Trading LLC',
         designation: 'Authorised BLIT Distributor',
         isHeadOffice: false,
         country: 'UAE',
         city: 'Dubai, UAE',
-        address: 'Dubai, UAE',
-        email: 'info@wellvolttrading.com',
-        lat: 25.2697,
-        lng: 55.3095
+        address: 'Dubai Industrial City, Dubai, UAE',
+        email: 'sales1@wellvolt.ae',
+        mapUrl: 'https://maps.app.goo.gl/LoFfUJhvDLaZZf778?g_st=iwb',
+        lat: 24.8590,
+        lng: 55.0367
       },
       {
         id: 'finetools-dubai',
-        name: 'Finetools',
+        name: 'Fine Tools Trading LLC',
         designation: 'Authorised BLIT Dealer',
         isHeadOffice: false,
         country: 'UAE',
         city: 'Dubai, UAE',
-        address: 'Dubai, UAE',
-        email: 'sales@finetools.ae',
-        lat: 25.2712,
-        lng: 55.3068
+        address: 'Dubai Investment Park 2, Dubai, UAE',
+        email: 'dxbsales@finetool.ae',
+        mapUrl: 'https://maps.app.goo.gl/hsyEo7KYuf9o1wGr7',
+        lat: 24.9829207,
+        lng: 55.1939286
       },
       {
-        id: 'supreme-dubai',
-        name: 'Supreme',
+        id: 'supreme-ajman',
+        name: 'Supreme Industrial Tools Trading LLC',
         designation: 'Authorised BLIT Dealer',
         isHeadOffice: false,
         country: 'UAE',
-        city: 'Dubai, UAE',
-        address: 'Dubai, UAE',
-        email: 'info@supremedubai.ae',
-        lat: 25.2675,
-        lng: 55.3125
+        city: 'Ajman, UAE',
+        address: 'Al Jiddah Street, Al Jurf 01, Opp. China Mall, Ajman, UAE',
+        email: 'shafeeq.supreme@gmail.com',
+        mapUrl: 'https://maps.app.goo.gl/1mu8g2crnAtACYye6?g_st=iwb',
+        lat: 25.3764,
+        lng: 55.4771
       },
       {
-        id: 'delta-dubai',
-        name: 'Delta',
+        id: 'delta-uaq',
+        name: 'Delta Building Materials Trading LLC',
         designation: 'Authorised BLIT Dealer',
         isHeadOffice: false,
         country: 'UAE',
-        city: 'Dubai, UAE',
-        address: 'Dubai, UAE',
-        email: 'info@deltaelectrical.ae',
-        lat: 25.2580,
-        lng: 55.3200
+        city: 'Umm Al Quwain, UAE',
+        address: 'Near China Roundabout, New Industrial Area, Umm Al Quwain, UAE',
+        email: 'deltabldguaq@gmail.com',
+        mapUrl: 'https://maps.app.goo.gl/3viid46wRE9vXUrd7?g_st=iwb',
+        lat: 25.54307,
+        lng: 55.67167
       },
       {
         id: 'smart-building-oman',
@@ -502,18 +522,6 @@
         email: 'info@smartbuilding.om',
         lat: 23.5880,
         lng: 58.3829
-      },
-      {
-        id: 'blit-head-office',
-        name: 'BLIT Head Office',
-        designation: 'Head Office',
-        isHeadOffice: true,
-        country: 'United Kingdom',
-        city: 'London, United Kingdom',
-        address: 'London, United Kingdom',
-        email: 'info@blitelectric.com',
-        lat: 51.5074,
-        lng: -0.1278
       }
     ];
 
@@ -572,6 +580,9 @@
           leafletMap.setView([partner.lat, partner.lng], 13, { animate: true });
           const marker = markerMap.get(id);
           if (marker) marker.openPopup();
+          if (window.innerWidth <= 960) {
+            document.getElementById('where-to-buy-map').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
         }
       };
 
@@ -585,7 +596,7 @@
           return;
         }
         cardsContainer.innerHTML = items.map(p => `
-          <div class="dn-card ${activePartnerId === p.id ? 'active' : ''}" data-id="${p.id}">
+          <div class="dn-card ${activePartnerId === p.id ? 'active' : ''}" data-id="${p.id}" style="${p.isHeadOffice ? 'border: 1.5px solid #0F172A; background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);' : ''}">
             <span class="dn-card-designation ${p.isHeadOffice ? 'head-office' : ''}">${p.designation}</span>
             <h3>${p.name}</h3>
             <div class="dn-card-meta">
@@ -598,9 +609,12 @@
                 <a href="mailto:${p.email}">${p.email}</a>
               </span>
             </div>
-            <button type="button" class="dn-view-map-btn" data-id="${p.id}">
-              View on Map →
-            </button>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+              <button type="button" class="dn-view-map-btn" data-id="${p.id}">
+                View on Map →
+              </button>
+              ${p.mapUrl ? `<a href="${p.mapUrl}" target="_blank" rel="noopener noreferrer" style="font-size: 12.5px; font-weight: 600; color: #475569; text-decoration: none; padding: 6px 10px;">Google Maps ↗</a>` : ''}
+            </div>
           </div>
         `).join('');
 
@@ -630,7 +644,8 @@
               <div style="font-size:11px;font-weight:700;color:${p.isHeadOffice ? '#0F172A' : '#8A0B0E'};text-transform:uppercase;margin-bottom:4px;">${p.designation}</div>
               <div style="font-size:15px;font-weight:700;color:#111827;margin-bottom:4px;">${p.name}</div>
               <div style="font-size:12.5px;color:#475569;margin-bottom:4px;">${p.address}</div>
-              <div style="font-size:12.5px;"><a href="mailto:${p.email}" style="color:#8A0B0E;text-decoration:none;font-weight:600;">${p.email}</a></div>
+              <div style="font-size:12.5px;margin-bottom:${p.mapUrl ? '6px' : '0'};"><a href="mailto:${p.email}" style="color:#8A0B0E;text-decoration:none;font-weight:600;">${p.email}</a></div>
+              ${p.mapUrl ? `<div style="font-size:12px;"><a href="${p.mapUrl}" target="_blank" rel="noopener noreferrer" style="color:#0F172A;text-decoration:underline;font-weight:600;">Open in Google Maps ↗</a></div>` : ''}
             </div>
           `);
           markerMap.set(p.id, marker);

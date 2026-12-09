@@ -11,9 +11,13 @@
   <link rel="stylesheet" href="./style.css">
   <style>
     .bad-hero {
-      background: linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #334155 100%);
+      position: relative;
+      background-color: #0F172A;
+      background-image: linear-gradient(90deg, rgba(11, 15, 25, 0.90) 0%, rgba(15, 23, 42, 0.68) 55%, rgba(15, 23, 42, 0.35) 100%), url('./assets/banners/distributor_partner_hero.webp');
+      background-size: cover;
+      background-position: center;
       color: #FFFFFF;
-      padding: 68px 0 56px;
+      padding: 84px 0 72px;
     }
     .bad-hero h1 {
       font-family: var(--font-heading);
@@ -266,7 +270,7 @@
         <!-- Why Partner with BLIT -->
         <div class="bad-why-card">
           <h2>Why Partner with BLIT</h2>
-          <p>We build long-term commercial partnerships with established electrical wholesalers, importers, and project suppliers across key international markets.</p>
+          <p>We build long-term commercial partnerships with established electrical wholesalers, dealers, and project suppliers across key international markets.</p>
           <ul class="bad-benefit-list">
             <li class="bad-benefit-item">
               <div class="bad-benefit-icon">
@@ -274,7 +278,7 @@
               </div>
               <div>
                 <h4>Comprehensive Product Portfolio</h4>
-                <span>Eight coordinated categories covering switches, sockets, weatherproof accessories, cable management, and ventilation.</span>
+                <span>Coordinated categories covering switches, sockets, weatherproof accessories, cable management, and ventilation.</span>
               </div>
             </li>
             <li class="bad-benefit-item">
@@ -319,7 +323,7 @@
                 <input type="email" id="business-email" required placeholder="name@company.com">
               </div>
               <div class="bad-field">
-                <label for="phone-whatsapp">Phone / WhatsApp *</label>
+                <label for="phone-whatsapp">Phone / Mobile *</label>
                 <input type="tel" id="phone-whatsapp" required placeholder="+971 50 000 0000">
               </div>
             </div>
@@ -342,8 +346,8 @@
             </div>
 
             <div class="bad-field">
-              <label for="company-details">Company Profile / Details *</label>
-              <textarea id="company-details" rows="4" required placeholder="Share your company overview, distribution reach, showroom or warehouse capacity, and target markets..."></textarea>
+              <label for="company-details">Company Overview *</label>
+              <textarea id="company-details" rows="4" required placeholder="Briefly describe your business, market coverage, and distribution experience."></textarea>
             </div>
 
             <button type="submit" class="bad-submit-btn">Submit Application</button>

@@ -154,7 +154,7 @@ export const IMAGE_BG_MAP = {
   "/assets/products/weatherproof/BTAGZ4010L.webp": "#ffffff",
   "/assets/products/weatherproof/BTAGZ4030L.webp": "#ffffff",
   "/assets/products/weatherproof/BTAGZ4030L_INSIDE.webp": "#ffffff",
-  "/assets/products/weatherproof/isolator.webp": "#f7f7f7",
+  "/assets/products/weatherproof/isolator.webp": "#ffffff",
   "/assets/products/industrial_plug_socket/industrial_plug_socket.webp": "#f7f7f7",
   "/assets/products/wiring_accessories/cable_reel.webp": "#ffffff",
   "/assets/products/wiring_accessories/cable_reel.webp?v=4": "#ffffff",
@@ -1462,45 +1462,31 @@ export const PRODUCTS_DATA = [
         range: "IP66 Switch"
       },
       {
-        name: "IP66 13A 1-Gang Switched Socket (BTAGZ4010L)",
-        img: "/assets/products/weatherproof/BTAGZ4010L.webp?v=8",
-        desc: "13A 250V~ 1-Gang single switched socket outlet housed in IP66 weatherproof lockable protective enclosure with neon indicator (Model BTAGZ4010L).",
-        specs: ["IP66 Waterproof & Dustproof", "13A BS 1363-2 Rated", "Padlock Lockable Lid"],
-        range: "IP66 Socket"
-      },
-      {
-        name: "IP66 13A 2-Gang Twin Switched Socket (BTAGZ4030L)",
-        img: "/assets/products/weatherproof/BTAGZ4030L.webp?v=8",
-        desc: "13A 250V~ 2-Gang twin switched socket outlet housed in IP66 weatherproof lockable protective enclosure with dual neon indicators (Model BTAGZ4030L).",
-        specs: ["IP66 Waterproof & Dustproof", "Twin 13A BS 1363-2 Sockets", "Lockable Weatherproof Cover"],
-        range: "IP66 Socket"
-      },
-      {
-        name: "IP66 13A Twin Switched Socket - Internal View (BTAGZ4030L)",
-        img: "/assets/products/weatherproof/BTAGZ4030L_INSIDE.webp?v=8",
-        desc: "High-resolution internal view of the BTAGZ4030L IP66 2-Gang switched socket showing double pole switches, clear neon windows, and safety shutters.",
-        specs: ["High-Impact Polycarbonate", "Double Pole Switching", "Ergonomic Easy-Grip Latch"],
-        range: "IP66 Socket"
-      },
-      {
-        name: "IP66 1-Gang Socket Enclosure (BTAG401)",
+        name: "IP66 1-Gang Weatherproof Socket Enclosure (BTAG401)",
         img: "/assets/products/weatherproof/BTAG401.webp?v=8",
         desc: "Heavy-duty 1-Gang single socket weatherproof protective enclosure box with IP66 rating and semi-transparent front flap (Model BTAG401).",
         specs: ["IP66 Weatherproof Seal", "Accommodates 1-Gang Socket", "Lockable Cover"],
         range: "IP66 Socket"
       },
       {
-        name: "IP66 1-Gang Socket Enclosure - Open View (BTAG401)",
-        img: "/assets/products/weatherproof/BTAG401_INSIDE.webp?v=8",
-        desc: "Internal open view of BTAG401 weatherproof single socket enclosure showing rubber cable glands, seal gasket, and mounting bracket.",
-        specs: ["Moulded Gasket Seal", "Spring-Assisted Hinge", "Multi-Directional Cable Entry"],
-        range: "IP66 Socket"
-      },
-      {
-        name: "IP66 2-Gang Socket Enclosure (BTAG402)",
+        name: "IP66 2-Gang Weatherproof Socket Enclosure (BTAG402)",
         img: "/assets/products/weatherproof/BTAG402.webp?v=8",
         desc: "Heavy-duty 2-Gang twin socket weatherproof protective enclosure box with IP66 rating and transparent protective flap (Model BTAG402).",
         specs: ["IP66 Weatherproof Seal", "Accommodates 2-Gang Twin Socket", "Lockable Cover"],
+        range: "IP66 Socket"
+      },
+      {
+        name: "IP66 13A 1-Gang Switched Socket (BTAGZ4010L)",
+        img: "/assets/products/weatherproof/BTAG401_INSIDE.webp?v=8",
+        desc: "13A 250V~ 1-Gang single switched socket outlet housed in IP66 weatherproof lockable protective enclosure (Model BTAGZ4010L).",
+        specs: ["IP66 Waterproof & Dustproof", "13A BS 1363-2 Rated", "Padlock Lockable Lid"],
+        range: "IP66 Socket"
+      },
+      {
+        name: "IP66 13A 2-Gang Twin Switched Socket (BTAGZ4030L)",
+        img: "/assets/products/weatherproof/BTAGZ4030L_INSIDE.webp?v=8",
+        desc: "13A 250V~ 2-Gang twin switched socket outlet housed in IP66 weatherproof lockable protective enclosure with double pole switches and safety shutters (Model BTAGZ4030L).",
+        specs: ["IP66 Waterproof & Dustproof", "Twin 13A BS 1363-2 Sockets", "Double Pole Switching"],
         range: "IP66 Socket"
       },
       {
@@ -1561,8 +1547,7 @@ export const PRODUCTS_DATA = [
       },
       {
         name: "BLIT Isolator Switches",
-        models: "20A DP | 32A | 45A DP | 63A",
-        img: "/assets/products/weatherproof/isolator.webp",
+        img: "/assets/products/weatherproof/isolator.webp?v=2",
         desc: "Durable double-pole isolator switches engineered for dependable electrical isolation, convenient operation, and reliable power control.",
         overview: "BLIT Isolator Switches are designed to provide dependable electrical isolation and control across residential, commercial, and professional environments. Combining durable construction with practical functionality, the range offers reliable switching solutions for suitable fixed electrical appliances and electrical installations.\n\nFeaturing double-pole switching mechanisms, BLIT Isolators allow simultaneous switching of live and neutral conductors for effective circuit isolation. Their robust construction and practical rocker design support convenient operation and dependable everyday performance. Available in different current ratings and BLIT switch ranges, the collection reflects the brand's commitment to quality, durability, and reliable electrical solutions.",
         keyFeatures: [

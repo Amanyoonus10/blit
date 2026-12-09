@@ -3,160 +3,201 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us | Blit Electric</title>
-  <meta name="description" content="Get in touch with BLIT Electric for product specifications, distribution inquiries, and corporate support.">
+  <title>Contact BLIT | Blit Electric</title>
+  <meta name="description" content="Connect with BLIT Electric UK Ltd for product enquiries, support and general information.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
   <style>
+    body {
+      background-color: #FFFFFF;
+    }
     .contact-hero {
-      background: linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #334155 100%);
+      position: relative;
+      background-color: #0B0D12;
+      background-image: linear-gradient(90deg, rgba(11, 13, 18, 0.92) 0%, rgba(11, 13, 18, 0.72) 52%, rgba(11, 13, 18, 0.35) 100%), url('./assets/banners/contact_blit_banner.webp');
+      background-size: cover;
+      background-position: center;
       color: #FFFFFF;
-      padding: 68px 0 56px;
+      padding: 96px 0 88px;
+    }
+    .contact-hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
     }
     .contact-hero h1 {
       font-family: var(--font-heading);
-      font-size: 42px;
+      font-size: 46px;
       font-weight: 800;
-      letter-spacing: -0.5px;
+      letter-spacing: -0.6px;
       margin-bottom: 14px;
       color: #FFFFFF;
     }
     .contact-hero p {
-      font-size: 16.5px;
-      color: #CBD5E1;
-      max-width: 640px;
+      font-size: 17px;
+      color: #E2E8F0;
+      max-width: 580px;
       line-height: 1.65;
     }
-    .contact-section {
-      background: #FBF9F5;
-      padding: 60px 0 80px;
+    .contact-office-section {
+      background: #FFFFFF;
+      padding: 96px 0 110px;
     }
-    .contact-layout {
+    .contact-office-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .contact-office-grid {
       display: grid;
-      grid-template-columns: 1fr 1.35fr;
-      gap: 36px;
-      align-items: start;
+      grid-template-columns: 1fr 0.92fr;
+      gap: 72px;
+      align-items: center;
     }
-    .contact-info-panel {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-    .contact-info-card {
-      background: #FFFFFF;
-      border: 1px solid #E5E7EB;
-      border-radius: 16px;
-      padding: 26px 24px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.03);
-    }
-    .contact-info-card h3 {
-      font-family: var(--font-heading);
-      font-size: 18px;
+    .office-label {
+      display: inline-block;
+      font-size: 12px;
       font-weight: 700;
-      color: #111827;
-      margin-bottom: 8px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #C10914;
+      margin-bottom: 12px;
     }
-    .contact-info-card p {
-      font-size: 14px;
-      color: #475569;
-      line-height: 1.6;
-      margin-bottom: 8px;
-    }
-    .contact-info-card a {
-      color: #8A0B0E;
-      font-weight: 600;
-      text-decoration: none;
-      font-size: 14px;
-    }
-    .contact-info-card a:hover {
-      text-decoration: underline;
-    }
-    .contact-form-panel {
-      background: #FFFFFF;
-      border: 1px solid #E5E7EB;
-      border-radius: 20px;
-      padding: 36px 34px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.04);
-    }
-    .contact-form-panel h2 {
+    .office-details h2 {
       font-family: var(--font-heading);
-      font-size: 24px;
+      font-size: 36px;
       font-weight: 800;
-      color: #111827;
-      margin-bottom: 22px;
+      color: #111111;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
     }
-    .cf-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
+    .office-company {
+      font-size: 18px;
+      font-weight: 600;
+      color: #111111;
+      margin-bottom: 32px;
+    }
+    .office-rows {
+      border-top: 1px solid #E5E7EB;
+    }
+    .office-row {
+      display: flex;
+      align-items: flex-start;
       gap: 16px;
-      margin-bottom: 16px;
+      padding: 22px 0;
+      border-bottom: 1px solid #E5E7EB;
     }
-    .cf-field {
-      margin-bottom: 16px;
+    .office-icon {
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      border-radius: 8px;
+      background: rgba(193, 9, 20, 0.07);
+      color: #C10914;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
     }
-    .cf-row .cf-field {
-      margin-bottom: 0;
+    .office-row-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #6B7280;
+      margin-bottom: 4px;
     }
-    .cf-field label {
+    .office-row-value {
+      font-size: 16.5px;
+      font-weight: 500;
+      color: #111111;
+      line-height: 1.5;
+    }
+    .office-row-value a {
+      color: #111111;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+    .office-row-value a:hover {
+      color: #C10914;
+    }
+    .office-socials {
+      margin-top: 32px;
+    }
+    .office-socials-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #6B7280;
+      margin-bottom: 14px;
       display: block;
-      font-size: 12.5px;
-      font-weight: 700;
-      color: #334155;
-      margin-bottom: 6px;
     }
-    .cf-field input,
-    .cf-field select,
-    .cf-field textarea {
-      width: 100%;
-      background: #FBF9F5;
-      border: 1px solid #E2E8F0;
-      border-radius: 10px;
-      padding: 11px 14px;
-      font-size: 14px;
-      color: #111827;
-      font-family: inherit;
-      outline: none;
-      transition: border-color 0.2s ease;
+    .social-icons-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
     }
-    .cf-field input:focus,
-    .cf-field select:focus,
-    .cf-field textarea:focus {
-      border-color: #8A0B0E;
+    .social-icon-link {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid #E5E7EB;
+      color: #111111;
       background: #FFFFFF;
-    }
-    .cf-submit-btn {
-      width: 100%;
-      background: #8A0B0E;
-      color: #FFFFFF;
-      border: none;
-      padding: 15px 24px;
-      border-radius: 999px;
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       transition: all 0.2s ease;
-      margin-top: 8px;
-      box-shadow: 0 8px 20px rgba(138, 11, 14, 0.22);
     }
-    .cf-submit-btn:hover {
-      background: #FF1A1A;
+    .social-icon-link:hover {
+      border-color: #C10914;
+      color: #FFFFFF;
+      background: #C10914;
+      transform: translateY(-2px);
+    }
+    .office-visual {
+      width: 100%;
+    }
+    .office-visual img {
+      width: 100%;
+      height: auto;
+      max-height: 600px;
+      object-fit: cover;
+      border-radius: 16px;
+      display: block;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.08);
     }
     @media (max-width: 900px) {
-      .contact-layout { grid-template-columns: 1fr; }
-      .cf-row { grid-template-columns: 1fr; }
-      .contact-hero h1 { font-size: 32px; }
+      .contact-office-grid {
+        grid-template-columns: 1fr;
+        gap: 44px;
+      }
+      .office-visual img {
+        max-height: 460px;
+      }
+      .contact-hero h1 {
+        font-size: 34px;
+      }
     }
     @media (max-width: 640px) {
-      .contact-hero { padding: 42px 0 36px; }
-      .contact-hero h1 { font-size: 27px; }
-      .contact-hero p { font-size: 14.5px; }
-      .contact-section { padding: 32px 0 56px; }
-      .contact-info-card,
-      .contact-form-panel {
-        padding: 24px 18px;
-        border-radius: 16px;
+      .contact-hero {
+        padding: 58px 0 52px;
+      }
+      .contact-hero h1 {
+        font-size: 29px;
+      }
+      .contact-hero p {
+        font-size: 15px;
+      }
+      .contact-office-section {
+        padding: 48px 0 60px;
+      }
+      .office-details h2 {
+        font-size: 28px;
       }
     }
   </style>
@@ -213,86 +254,97 @@
     </div>
   </header>
 
+  <!-- Wide Top Banner -->
   <section class="contact-hero">
-    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
-      <h1>Contact Us</h1>
-      <p>Reach out to the BLIT Electric team for product inquiries, technical support, or regional distribution information.</p>
+    <div class="contact-hero-inner">
+      <h1>Contact BLIT</h1>
+      <p>Connect with us for product enquiries, support and general information.</p>
     </div>
   </section>
 
-  <section class="contact-section">
-    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
-      <div class="contact-layout">
+  <!-- Clean 2-Column Head Office Section -->
+  <section class="contact-office-section">
+    <div class="contact-office-container">
+      <div class="contact-office-grid">
 
-        <div class="contact-info-panel">
-          <div class="contact-info-card">
-            <h3>BLIT Head Office</h3>
-            <p>London, United Kingdom</p>
-            <a href="mailto:info@blitelectric.com">info@blitelectric.com</a>
+        <!-- Left Side: Head Office Details -->
+        <div class="office-details">
+          <span class="office-label">Corporate Headquarters</span>
+          <h2>Our Head Office</h2>
+          <p class="office-company">BLIT Electric UK Ltd</p>
+
+          <div class="office-rows">
+            <div class="office-row">
+              <div class="office-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <div class="office-row-title">Location</div>
+                <div class="office-row-value">London, United Kingdom</div>
+              </div>
+            </div>
+
+            <div class="office-row">
+              <div class="office-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="office-row-title">Email</div>
+                <div class="office-row-value">
+                  <a href="mailto:info@blitelectric.com">info@blitelectric.com</a>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div class="contact-info-card">
-            <h3>Distribution Network</h3>
-            <p>Connect with our authorised distributors and dealers across the UAE, Oman, and the United Kingdom.</p>
-            <a href="./distribution-network.html">View Distribution Network →</a>
-          </div>
-
-          <div class="contact-info-card">
-            <h3>Partnerships</h3>
-            <p>Interested in becoming an authorised BLIT distribution partner in your territory?</p>
-            <a href="./become-a-distributor.html">Become a Distributor →</a>
+          <div class="office-socials">
+            <span class="office-socials-label">Follow Us</span>
+            <div class="social-icons-row">
+              <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Facebook">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="LinkedIn">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="YouTube">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                  <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
 
-        <div class="contact-form-panel">
-          <h2>Send Us a Message</h2>
-          <form onsubmit="event.preventDefault(); alert('Thank you for contacting BLIT Electric. Our team will get back to you shortly.'); this.reset();">
-            <div class="cf-row">
-              <div class="cf-field">
-                <label for="cf-name">Full Name *</label>
-                <input type="text" id="cf-name" required placeholder="Your full name">
-              </div>
-              <div class="cf-field">
-                <label for="cf-company">Company / Organization</label>
-                <input type="text" id="cf-company" placeholder="Company name">
-              </div>
-            </div>
-
-            <div class="cf-row">
-              <div class="cf-field">
-                <label for="cf-email">Email Address *</label>
-                <input type="email" id="cf-email" required placeholder="name@company.com">
-              </div>
-              <div class="cf-field">
-                <label for="cf-country">Country / Region</label>
-                <input type="text" id="cf-country" placeholder="e.g., UAE, Oman, United Kingdom">
-              </div>
-            </div>
-
-            <div class="cf-field">
-              <label for="cf-subject">Subject *</label>
-              <select id="cf-subject" required>
-                <option value="">Select inquiry type...</option>
-                <option value="product">Product &amp; Technical Inquiry</option>
-                <option value="project">Project &amp; Specification Support</option>
-                <option value="general">General Corporate Inquiry</option>
-              </select>
-            </div>
-
-            <div class="cf-field">
-              <label for="cf-message">Message *</label>
-              <textarea id="cf-message" rows="5" required placeholder="How can our team assist you?"></textarea>
-            </div>
-
-            <button type="submit" class="cf-submit-btn">Send Message</button>
-          </form>
+        <!-- Right Side: Vertical Architectural Electrical Environment Image -->
+        <div class="office-visual">
+          <img src="./assets/banners/contact_blit_vertical.webp" alt="BLIT Architectural Electrical Hardware Environment" loading="lazy">
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- Normal BLIT Footer -->
   <footer class="main-footer">
     <div class="container footer-grid">
       <div class="footer-brand">

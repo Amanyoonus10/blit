@@ -53,19 +53,17 @@ pdf.set_auto_page_break(auto=True, margin=18)
 
 IP66_SOCKET_CATEGORIES = [
     {
-        "cat_title": "1. IP66 Weatherproof Switched Sockets (13A 250V~ BS 1363-2)",
+        "cat_title": "1. Weatherproof Enclosures (Lockable Polycarbonate)",
         "items": [
-            {"code": "BTAGZ4010L", "desc": "13A 1 Gang Single Switched Socket with Neon Indicator in IP66 Box", "dim": "110 x 110 x 95 mm", "std": "BS 1363-2 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAGZ4010L.webp"},
-            {"code": "BTAGZ4030L", "desc": "13A 2 Gang Twin Switched Socket with Dual Neon Indicators in IP66 Box", "dim": "170 x 110 x 95 mm", "std": "BS 1363-2 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAGZ4030L.webp"},
-            {"code": "BTAGZ4030L-IN", "desc": "Interior view showing double pole switches & child safety shutters", "dim": "170 x 110 x 95 mm", "std": "BS 1363-2 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAGZ4030L_INSIDE.webp"}
+            {"code": "BTAG401", "desc": "IP66 1-Gang Weatherproof Socket Enclosure", "dim": "110 x 110 x 95 mm", "std": "BS 1363 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG401.webp"},
+            {"code": "BTAG402", "desc": "IP66 2-Gang Weatherproof Socket Enclosure", "dim": "170 x 110 x 95 mm", "std": "BS 1363 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG402.webp"}
         ]
     },
     {
-        "cat_title": "2. IP66 Weatherproof Socket Enclosure Boxes (Lockable Polycarbonate)",
+        "cat_title": "2. Weatherproof Sockets (13A 250V~ BS 1363-2)",
         "items": [
-            {"code": "BTAG401", "desc": "IP66 Single Gang Lockable Weatherproof Socket Protective Enclosure", "dim": "110 x 110 x 95 mm", "std": "BS 1363 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG401.webp"},
-            {"code": "BTAG401-IN", "desc": "Internal view of IP66 1-Gang box showing cable gland & spring hinge", "dim": "110 x 110 x 95 mm", "std": "BS 1363 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG401_INSIDE.webp"},
-            {"code": "BTAG402", "desc": "IP66 Double Gang Lockable Weatherproof Twin Socket Protective Enclosure", "dim": "170 x 110 x 95 mm", "std": "BS 1363 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG402.webp"}
+            {"code": "BTAGZ4010L", "desc": "IP66 13A 1-Gang Switched Socket", "dim": "110 x 110 x 95 mm", "std": "BS 1363-2 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAG401_INSIDE.webp"},
+            {"code": "BTAGZ4030L", "desc": "IP66 13A 2-Gang Twin Switched Socket", "dim": "170 x 110 x 95 mm", "std": "BS 1363-2 / IP66", "img": "/Users/amanyoonus/Desktop/Blit/assets/products/weatherproof/BTAGZ4030L_INSIDE.webp"}
         ]
     }
 ]

@@ -2047,8 +2047,8 @@
           <p style="font-size: 15.5px; color: #94A3B8; line-height: 1.6; margin-bottom: 24px;">The BLIT IP66 collection brings together weatherproof switched sockets and protective enclosures, designed for practical outdoor power connections in residential, commercial and industrial spaces.</p>
         </div>
         <div style="display: flex; gap: 24px; align-items: center; justify-content: center; flex: 1; min-width: 320px;">
-          <img src="/assets/products/weatherproof/BTAGZ4030L.webp?v=8" alt="IP66 Twin Switched Socket" style="height: 230px; max-width: 230px; object-fit: contain; filter: drop-shadow(0 20px 35px rgba(0,0,0,0.5)); transform: rotate(-3deg); transition: transform 0.3s ease;">
-          <img src="/assets/products/weatherproof/BTAG401_INSIDE.webp?v=8" alt="IP66 1-Gang Enclosure Open" style="height: 230px; max-width: 230px; object-fit: contain; filter: drop-shadow(0 20px 35px rgba(0,0,0,0.5)); transform: rotate(3deg); transition: transform 0.3s ease;">
+          <img src="/assets/products/weatherproof/BTAGZ4030L_INSIDE.webp?v=8" alt="IP66 2-Gang Twin Switched Socket" style="height: 230px; max-width: 230px; object-fit: contain; filter: drop-shadow(0 20px 35px rgba(0,0,0,0.5)); transform: rotate(-3deg); transition: transform 0.3s ease;">
+          <img src="/assets/products/weatherproof/BTAG401_INSIDE.webp?v=8" alt="IP66 1-Gang Switched Socket" style="height: 230px; max-width: 230px; object-fit: contain; filter: drop-shadow(0 20px 35px rgba(0,0,0,0.5)); transform: rotate(3deg); transition: transform 0.3s ease;">
         </div>
       </div>
     </div>
@@ -2133,8 +2133,8 @@
           <!-- Category Filter Tabs -->
           <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;" id="ip66-socket-gallery-filters">
             <button class="ip66-socket-filter-btn active" onclick="filterIP66SocketProducts('all', event)" style="background: var(--primary-red); color: #FFFFFF; border: none; padding: 9px 20px; border-radius: 20px; font-size: 13px; font-weight: 700; cursor: pointer; transition: all 0.2s ease;">All</button>
-            <button class="ip66-socket-filter-btn" onclick="filterIP66SocketProducts('switched_sockets', event)" style="background: #F1F5F9; color: #334155; border: none; padding: 9px 18px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s ease;">Switched Sockets</button>
-            <button class="ip66-socket-filter-btn" onclick="filterIP66SocketProducts('enclosures', event)" style="background: #F1F5F9; color: #334155; border: none; padding: 9px 18px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s ease;">Enclosure Boxes</button>
+            <button class="ip66-socket-filter-btn" onclick="filterIP66SocketProducts('enclosures', event)" style="background: #F1F5F9; color: #334155; border: none; padding: 9px 18px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s ease;">Weatherproof Enclosures</button>
+            <button class="ip66-socket-filter-btn" onclick="filterIP66SocketProducts('switched_sockets', event)" style="background: #F1F5F9; color: #334155; border: none; padding: 9px 18px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s ease;">Weatherproof Sockets</button>
           </div>
         </div>
 
@@ -3008,12 +3008,10 @@
 
   <script>
     const UNIQUE_IP66_SOCKET_PRODUCTS = [
-      { code: "BTAGZ4010L", cat: "switched_sockets", name: "IP66 13A 1-Gang Switched Socket", desc: "13A 250V~ 1-Gang Single Switched Socket with Neon Indicator in IP66 Weatherproof Lockable Box", size: "110 x 110 x 95 mm", std: "BS 1363-2 / IP66", img: "/assets/products/weatherproof/BTAGZ4010L.webp?v=8" },
-      { code: "BTAGZ4030L", cat: "switched_sockets", name: "IP66 13A 2-Gang Twin Switched Socket", desc: "13A 250V~ 2-Gang Twin Switched Socket with Dual Neon Indicators in IP66 Weatherproof Enclosure", size: "170 x 110 x 95 mm", std: "BS 1363-2 / IP66", img: "/assets/products/weatherproof/BTAGZ4030L.webp?v=8" },
-      { code: "BTAGZ4030L-IN", cat: "switched_sockets", name: "IP66 13A Twin Socket (Internal View)", desc: "Interior view of 2-Gang IP66 switched socket showing double pole switches and child safety shutters", size: "170 x 110 x 95 mm", std: "BS 1363-2 / IP66", img: "/assets/products/weatherproof/BTAGZ4030L_INSIDE.webp?v=8" },
       { code: "BTAG401", cat: "enclosures", name: "IP66 1-Gang Weatherproof Socket Enclosure", desc: "IP66 Heavy-duty Single Gang Lockable Weatherproof Socket Protective Enclosure Box with Silicone Seal", size: "110 x 110 x 95 mm", std: "BS 1363 / IP66", img: "/assets/products/weatherproof/BTAG401.webp?v=8" },
-      { code: "BTAG401-IN", cat: "enclosures", name: "IP66 1-Gang Socket Enclosure (Open View)", desc: "Internal view of IP66 single gang weatherproof enclosure showing deep cable gland and spring hinge", size: "110 x 110 x 95 mm", std: "BS 1363 / IP66", img: "/assets/products/weatherproof/BTAG401_INSIDE.webp?v=8" },
-      { code: "BTAG402", cat: "enclosures", name: "IP66 2-Gang Weatherproof Socket Enclosure", desc: "IP66 Heavy-duty Double Gang Lockable Weatherproof Twin Socket Protective Enclosure Box", size: "170 x 110 x 95 mm", std: "BS 1363 / IP66", img: "/assets/products/weatherproof/BTAG402.webp?v=8" }
+      { code: "BTAG402", cat: "enclosures", name: "IP66 2-Gang Weatherproof Socket Enclosure", desc: "IP66 Heavy-duty Double Gang Lockable Weatherproof Twin Socket Protective Enclosure Box", size: "170 x 110 x 95 mm", std: "BS 1363 / IP66", img: "/assets/products/weatherproof/BTAG402.webp?v=8" },
+      { code: "BTAGZ4010L", cat: "switched_sockets", name: "IP66 13A 1-Gang Switched Socket", desc: "13A 250V~ 1-Gang Single Switched Socket in IP66 Weatherproof Lockable Box", size: "110 x 110 x 95 mm", std: "BS 1363-2 / IP66", img: "/assets/products/weatherproof/BTAG401_INSIDE.webp?v=8" },
+      { code: "BTAGZ4030L", cat: "switched_sockets", name: "IP66 13A 2-Gang Twin Switched Socket", desc: "13A 250V~ 2-Gang Twin Switched Socket in IP66 Weatherproof Lockable Enclosure", size: "170 x 110 x 95 mm", std: "BS 1363-2 / IP66", img: "/assets/products/weatherproof/BTAGZ4030L_INSIDE.webp?v=8" }
     ];
 
     function renderIP66SocketProducts(filter = 'all') {

@@ -226,7 +226,7 @@ ALL_DATASHEETS = [
     {
         "category": "Weatherproof Solutions",
         "name": "BLIT Isolator Switches",
-        "models": "20A DP | 32A | 45A DP | 63A",
+        "models": "",
         "img": "assets/products/weatherproof/isolator.webp",
         "desc": "Durable double-pole isolator switches engineered for dependable electrical isolation, convenient operation, and reliable power control.",
         "overview": "BLIT Isolator Switches are designed to provide dependable electrical isolation and control across residential, commercial, and professional environments. Combining durable construction with practical functionality, the range offers reliable switching solutions for suitable fixed electrical appliances and electrical installations. Featuring double-pole switching mechanisms, BLIT Isolators allow simultaneous switching of live and neutral conductors for effective circuit isolation.",
@@ -237,11 +237,10 @@ ALL_DATASHEETS = [
             "Convenient Rocker Operation"
         ],
         "specs_table": [
-            ("Available Current Ratings", "20A DP | 32A | 45A DP | 63A"),
             ("Switching Mechanism", "Double-Pole Simultaneous Live & Neutral Isolation"),
-            ("Operating Voltage", "250V~ / 415V~ AC 50/60 Hz"),
+            ("Operating Voltage", "250V~ / 440V~ AC 50/60 Hz"),
             ("Enclosure Protection", "Weatherproof & Impact-Resistant Housing"),
-            ("Operation", "Convenient Ergonomic Rocker / Lockable Rotary Control"),
+            ("Operation", "Convenient Ergonomic Rocker / Rotary Control"),
             ("Recommended Applications", "HVAC Units, Water Heaters, Fixed Appliances, Industrial Machinery")
         ]
     },

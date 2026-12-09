@@ -11,95 +11,80 @@
   <link rel="stylesheet" href="./style.css">
   <style>
     .about-hero {
-      background: linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #334155 100%);
+      position: relative;
+      background-color: #0F172A;
+      background-image: linear-gradient(90deg, rgba(11, 15, 25, 0.88) 0%, rgba(15, 23, 42, 0.65) 55%, rgba(15, 23, 42, 0.32) 100%), url('./assets/banners/about_london_hero.webp');
+      background-size: cover;
+      background-position: center;
       color: #FFFFFF;
-      padding: 72px 0 60px;
+      padding: 96px 0 84px;
     }
     .about-hero h1 {
       font-family: var(--font-heading);
-      font-size: 44px;
+      font-size: 46px;
       font-weight: 800;
-      letter-spacing: -0.5px;
+      letter-spacing: -0.6px;
       margin-bottom: 16px;
       color: #FFFFFF;
     }
     .about-hero p {
       font-size: 17px;
-      color: #CBD5E1;
+      color: #E2E8F0;
       max-width: 720px;
       line-height: 1.65;
     }
     .about-section {
       background: #FBF9F5;
-      padding: 64px 0 80px;
+      padding: 72px 0 88px;
     }
     .about-card-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
-      margin-top: 36px;
     }
     .about-card {
       background: #FFFFFF;
       border: 1px solid #E5E7EB;
       border-radius: 18px;
-      padding: 32px 28px;
+      padding: 36px 30px;
       box-shadow: 0 8px 24px rgba(0,0,0,0.03);
     }
     .about-card h3 {
       font-family: var(--font-heading);
-      font-size: 20px;
+      font-size: 21px;
       font-weight: 800;
       color: #111827;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     .about-card p {
       font-size: 14.5px;
       color: #475569;
-      line-height: 1.65;
+      line-height: 1.7;
     }
-    .about-cta-row {
-      margin-top: 48px;
-      display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
+    @media (max-width: 900px) {
+      .about-card-grid {
+        grid-template-columns: 1fr;
+      }
+      .about-hero h1 {
+        font-size: 36px;
+      }
     }
-    .about-btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #8A0B0E;
-      color: #FFFFFF;
-      padding: 14px 28px;
-      border-radius: 999px;
-      font-size: 14.5px;
-      font-weight: 700;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-    .about-btn-primary:hover {
-      background: #FF1A1A;
-    }
-    .about-btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #FFFFFF;
-      color: #111827;
-      border: 1px solid #CBD5E1;
-      padding: 14px 28px;
-      border-radius: 999px;
-      font-size: 14.5px;
-      font-weight: 700;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-    .about-btn-secondary:hover {
-      border-color: #8A0B0E;
-      color: #8A0B0E;
-    }
-    @media (max-width: 768px) {
-      .about-hero h1 { font-size: 34px; }
+    @media (max-width: 640px) {
+      .about-hero {
+        padding: 58px 0 52px;
+      }
+      .about-hero h1 {
+        font-size: 30px;
+      }
+      .about-hero p {
+        font-size: 15px;
+      }
+      .about-section {
+        padding: 40px 0 56px;
+      }
+      .about-card {
+        padding: 26px 22px;
+      }
     }
   </style>
 </head>
@@ -166,22 +151,17 @@
     <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
       <div class="about-card-grid">
         <div class="about-card">
-          <h3>Refined Design</h3>
-          <p>From screwless flat-profile switches in brushed chrome and satin brass to everyday architectural finishes, BLIT products are designed to complement modern interiors.</p>
+          <h3>Design with Purpose</h3>
+          <p>BLIT combines clean architectural styling, refined finishes, and thoughtful detailing to create electrical products that complement contemporary spaces with a distinctive, premium character.</p>
         </div>
         <div class="about-card">
-          <h3>Dependable Performance</h3>
-          <p>Every switch, socket, weatherproof enclosure, cable management system, and ventilation unit is built for consistent performance across residential, commercial, and industrial installations.</p>
+          <h3>Engineered to Perform</h3>
+          <p>Across its product portfolio, BLIT focuses on practical functionality, consistent quality, and dependable performance for residential, commercial, and industrial applications.</p>
         </div>
         <div class="about-card">
-          <h3>Global Presence</h3>
-          <p>Headquartered in the United Kingdom and supported by authorised distributors and dealers across the UAE and Oman, BLIT delivers reliable supply and partner support across key markets.</p>
+          <h3>Trusted Market Presence</h3>
+          <p>With its head office in the United Kingdom and a growing network of authorised distributors and dealers, BLIT is expanding across key markets with a clear focus on reliable supply, strong partnerships, and consistent brand standards.</p>
         </div>
-      </div>
-
-      <div class="about-cta-row">
-        <a href="./distribution-network.html" class="about-btn-primary">Explore Distribution Network →</a>
-        <a href="./contact.html" class="about-btn-secondary">Contact Us</a>
       </div>
     </div>
   </section>
