@@ -102,11 +102,11 @@ button {
 }
 
 .footer-logo-img {
-  height: 48px;
+  height: 40px;
   width: auto;
   max-width: 140px;
   object-fit: contain;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
   display: block;
 }
 
@@ -2476,15 +2476,15 @@ button {
 .main-footer {
   background-color: var(--neutral-dark);
   color: #AAAAAA;
-  padding: 80px 0 40px;
+  padding: 36px 0 28px;
   border-top: 1px solid #222222;
 }
 
 .footer-grid {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr;
-  gap: 50px;
-  margin-bottom: 60px;
+  gap: 36px;
+  margin-bottom: 0;
 }
 
 .footer-logo {
@@ -2492,13 +2492,13 @@ button {
   font-size: 32px;
   font-weight: 800;
   color: var(--primary-red);
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 
 .footer-desc {
-  font-size: 14px;
-  line-height: 1.6;
-  margin-bottom: 24px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  margin-bottom: 0;
   color: #888888;
 }
 
@@ -2510,19 +2510,19 @@ button {
 .footer-title {
   font-family: var(--font-heading);
   color: #FFFFFF;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 600;
-  margin-bottom: 24px;
+  margin-bottom: 12px;
 }
 
 .footer-links {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 7px;
 }
 
 .footer-links a {
-  font-size: 14px;
+  font-size: 13.5px;
   color: #888888;
 }
 
@@ -2838,19 +2838,19 @@ button {
 
 @media (max-width: 768px) {
   .main-footer {
-    padding: 48px 0 32px !important;
+    padding: 32px 0 24px !important;
   }
   .footer-grid {
     grid-template-columns: 1fr !important;
-    gap: 30px !important;
-    margin-bottom: 24px !important;
+    gap: 22px !important;
+    margin-bottom: 0 !important;
   }
   .footer-links a {
-    padding: 4px 0;
+    padding: 3px 0;
     display: inline-block;
   }
   .footer-desc {
-    margin-bottom: 12px !important;
+    margin-bottom: 8px !important;
   }
 }
 
