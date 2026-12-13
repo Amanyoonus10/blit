@@ -21,54 +21,54 @@
       background-size: cover;
       background-position: center;
       color: #FFFFFF;
-      padding: 64px 0 58px;
+      padding: 36px 0 32px;
     }
     .dn-page-hero h1 {
       font-family: var(--font-heading);
-      font-size: 42px;
+      font-size: 36px;
       font-weight: 800;
       letter-spacing: -0.5px;
-      margin-bottom: 12px;
+      margin-bottom: 6px;
       color: #FFFFFF;
     }
     .dn-page-hero p {
-      font-size: 16px;
+      font-size: 15px;
       color: #CBD5E1;
-      max-width: 680px;
-      line-height: 1.6;
+      max-width: 640px;
+      line-height: 1.5;
     }
     .dn-main-section {
       background: #FBF9F5;
-      padding: 36px 0 60px;
+      padding: 24px 0 44px;
     }
     .dn-filter-bar {
       background: #FFFFFF;
       border: 1px solid #E5E7EB;
-      border-radius: 16px;
-      padding: 20px 24px;
+      border-radius: 14px;
+      padding: 14px 18px;
       display: grid;
       grid-template-columns: 1fr 1fr 1.4fr;
-      gap: 16px;
-      margin-bottom: 24px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+      gap: 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.03);
     }
     .dn-filter-group label {
       display: block;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.7px;
       color: #64748B;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
     .dn-filter-group select,
     .dn-filter-group input {
       width: 100%;
       background: #F8FAFC;
       border: 1px solid #E2E8F0;
-      border-radius: 10px;
-      padding: 11px 14px;
-      font-size: 14px;
+      border-radius: 9px;
+      padding: 9px 12px;
+      font-size: 13.5px;
       color: #111827;
       font-family: inherit;
       outline: none;
@@ -81,16 +81,16 @@
     .dn-map-tabs {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
+      gap: 8px;
+      margin-bottom: 16px;
     }
     .dn-map-tab {
       background: #FFFFFF;
       border: 1px solid #E2E8F0;
       color: #334155;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
-      padding: 9px 20px;
+      padding: 7px 18px;
       border-radius: 999px;
       cursor: pointer;
       transition: all 0.2s ease;
@@ -106,37 +106,51 @@
     }
     .dn-split-grid {
       display: grid;
-      grid-template-columns: 1.05fr 1.25fr;
-      gap: 24px;
-      align-items: start;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 20px;
+      align-items: stretch;
     }
     .dn-cards-list {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
+      max-height: 540px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+    .dn-cards-list::-webkit-scrollbar {
+      width: 6px;
+    }
+    .dn-cards-list::-webkit-scrollbar-track {
+      background: #F1F5F9;
+      border-radius: 999px;
+    }
+    .dn-cards-list::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 999px;
     }
     .dn-card {
       background: #FFFFFF;
       border: 1px solid #E5E7EB;
       border-radius: 14px;
-      padding: 20px 22px;
+      padding: 15px 18px;
       transition: all 0.2s ease;
       box-shadow: 0 4px 12px rgba(0,0,0,0.02);
     }
     .dn-card:hover,
     .dn-card.active {
       border-color: #8A0B0E;
-      box-shadow: 0 10px 24px rgba(138, 11, 14, 0.08);
+      box-shadow: 0 8px 20px rgba(138, 11, 14, 0.08);
     }
     .dn-card-designation {
       display: inline-block;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.6px;
-      padding: 4px 10px;
+      padding: 3px 9px;
       border-radius: 6px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
       background: rgba(138, 11, 14, 0.08);
       color: #8A0B0E;
     }
@@ -146,24 +160,24 @@
     }
     .dn-card h3 {
       font-family: var(--font-heading);
-      font-size: 19px;
+      font-size: 16.5px;
       font-weight: 700;
       color: #111827;
-      margin-bottom: 10px;
+      margin-bottom: 7px;
     }
     .dn-card-meta {
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      font-size: 13.5px;
+      gap: 4px;
+      font-size: 13px;
       color: #475569;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
     .dn-card-meta span {
       display: flex;
       align-items: flex-start;
-      gap: 8px;
-      line-height: 1.45;
+      gap: 7px;
+      line-height: 1.4;
     }
     .dn-card-meta a {
       color: #1E293B;
@@ -181,9 +195,9 @@
       background: #F8FAFC;
       border: 1px solid #CBD5E1;
       color: #0F172A;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
-      padding: 8px 16px;
+      padding: 6px 14px;
       border-radius: 999px;
       cursor: pointer;
       transition: all 0.2s ease;
@@ -198,9 +212,7 @@
       border: 1px solid #E5E7EB;
       border-radius: 16px;
       overflow: hidden;
-      height: 600px;
-      position: sticky;
-      top: 100px;
+      height: 540px;
       box-shadow: 0 8px 24px rgba(0,0,0,0.04);
     }
     #where-to-buy-map {
@@ -208,21 +220,21 @@
       height: 100%;
     }
     .dn-bottom-cta {
-      margin-top: 48px;
+      margin-top: 28px;
       background: #FFFFFF;
       border: 1px solid #E5E7EB;
-      border-radius: 20px;
-      padding: 36px 40px;
+      border-radius: 18px;
+      padding: 24px 30px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 20px;
       flex-wrap: wrap;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.03);
     }
     .dn-bottom-cta h2 {
       font-family: var(--font-heading);
-      font-size: 24px;
+      font-size: 21px;
       font-weight: 800;
       color: #111827;
       margin: 0;
@@ -252,9 +264,13 @@
       .dn-split-grid {
         grid-template-columns: 1fr;
       }
+      .dn-cards-list {
+        max-height: none;
+        overflow-y: visible;
+        padding-right: 0;
+      }
       .dn-map-box {
         height: 360px;
-        position: static;
       }
       .dn-page-hero h1 {
         font-size: 32px;
@@ -654,10 +670,11 @@
         });
 
         if (fitBounds) {
+          leafletMap.invalidateSize({ animate: false });
           if (items.length === 1) {
             leafletMap.setView([items[0].lat, items[0].lng], 12);
           } else {
-            leafletMap.fitBounds(bounds, { padding: [45, 45], maxZoom: 12 });
+            leafletMap.fitBounds(bounds, { padding: [55, 55], maxZoom: 11 });
           }
         }
       };
@@ -696,8 +713,10 @@
         }
         leafletMap = L.map('where-to-buy-map', {
           scrollWheelZoom: false,
-          zoomControl: true
-        }).setView([25.2048, 55.2708], 5);
+          zoomControl: true,
+          zoomSnap: 0.25,
+          zoomDelta: 0.5
+        }).setView([36.0, 28.0], 3);
 
         L.tileLayer('https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png', {
           attribution: '&copy; OpenStreetMap contributors',
