@@ -12,10 +12,13 @@ def prepare_thumb(path):
     out_path = os.path.join('/tmp/blit_cw_thumbnails', thumb_name)
     with Image.open(path) as img:
         img = img.convert('RGBA')
-        bg = Image.new('RGB', img.size, (255, 255, 255))
-        bg.paste(img, mask=img.split()[3])
-        bg.thumbnail((320, 320), Image.Resampling.LANCZOS)
-        bg.save(out_path, 'JPEG', quality=88, optimize=True)
+        img.thumbnail((360, 260), Image.Resampling.LANCZOS)
+        # Preserve exact aspect ratio centered on a 380x280 (19:14) white canvas
+        bg = Image.new('RGB', (380, 280), (255, 255, 255))
+        px = (380 - img.width) // 2
+        py = (280 - img.height) // 2
+        bg.paste(img, (px, py), mask=img.split()[3])
+        bg.save(out_path, 'JPEG', quality=90, optimize=True)
     return out_path
 
 class PDF(FPDF):
